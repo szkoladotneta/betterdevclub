@@ -11,19 +11,19 @@ Ten skill przeprowadza powtarzalny workflow od surowego nagrania Riverside (`192
 
 ---
 
-## Krok 1: Zbierz wejście i wybierz „dopaminkowe” fragmenty
+## Krok 1: Uzgodnij styl, zbierz wejście i wybierz fragment
 
-1. Ustal:
+1. **Zapytaj o styl przed montażem lub renderem**, chyba że użytkownik już wskazał styl dla tej rolki. Pokaż 2–3 pasujące opcje z [`styles/README.md`](styles/README.md), krótko wyjaśnij różnice i wskaż rekomendację. Nie wybieraj stylu za użytkownika: `retro-8bit-v2` możesz polecić, ale nie stosuj go bez potwierdzenia. Dopóki użytkownik nie wybierze stylu, możesz analizować transkrypcję i proponować fragmenty, ale nie zaczynaj montażu ani renderu, także próbnego.
+2. Ustal:
    - numer odcinka i plik transkrypcji (`transcriptions/XXX.json`),
-   - ścieżkę do pełnego nagrania wideo (`*.mp4`, układ Riverside 50/50: lewa połowa = Piotrek, prawa połowa = Kajetan),
-   - preferowany styl z `styles/README.md` (domyślnie **`retro-8bit-v2`**).
-2. Jeśli użytkownik nie wskazał konkretnego momentu, przeanalizuj transkrypcję i zaproponuj **3–4 najlepsze kandydatury** ocenione przez **5 filtrów dopaminkowych**:
+   - ścieżkę do pełnego nagrania wideo (`*.mp4`, układ Riverside 50/50: lewa połowa = Piotrek, prawa połowa = Kajetan).
+3. Jeśli użytkownik nie wskazał konkretnego momentu, przeanalizuj transkrypcję i zaproponuj **3–4 najlepsze kandydatury** ocenione przez **5 filtrów dopaminkowych**:
    - **Hook w pierwszych 2 sekundach** — od razu kontrowersja, mocna teza albo konkretna sytuacja bez „cześć, dzisiaj porozmawiamy o…”.
    - **Napięcie / zwrot akcji (pattern interrupt)** — absurd z branży IT, zderzenie oczekiwań z rzeczywistością, puenta albo riposta współprowadzącego.
    - **Gęstość i rytm (20–45s idealnie, max 60s)** — można i warto robić agresywne **jump-cuty** (wycinać pauzy, dygresje i „yyy/eee”), żeby utrzymać tempo.
    - **Relatable dla devów** — problem, który każdy programista zna z własnej firmy (konsulting, AI, legacy, estymacje, rekrutacja, architektura).
    - **Potencjał na komentarze** — widz chce dopisać własną historię lub się pokłócić w komentarzach.
-3. Przed montażem pozwól użytkownikowi wybrać fragment (lub potwierdzić cięcia).
+4. Przed przejściem do montażu upewnij się, że użytkownik wybrał styl i fragment (lub potwierdził cięcia).
 
 ---
 

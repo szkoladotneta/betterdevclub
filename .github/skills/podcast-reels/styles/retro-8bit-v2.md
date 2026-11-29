@@ -1,4 +1,4 @@
-# Styl: `retro-8bit-v2` ★ (Rekomendowany / Domyślny)
+# Styl: `retro-8bit-v2` ★ (Rekomendowany)
 
 **Wzorzec TSX:** `../template/src/styles/RetroV2Clip2.tsx`, `../template/src/styles/RetroV2Clip1.tsx`  
 **Wspólne komponenty:** `../template/src/retroSprites.tsx`  
