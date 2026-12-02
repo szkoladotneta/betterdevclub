@@ -4,10 +4,11 @@
 
 ## Charakterystyka wizualna
 - **Inspiracja:** Dynamiczny montaż typu *Duncan Rogoff / motion-graphic reels*.
-- **Układ naprzemienny:**
-  1. Mówca widoczny w górnej/pełnej części kadru z dynamicznym **wjazdem z dołu** (`spring`),
-  2. Przełączanie na **pełnoekranowe karty kinetyczne** (duża typografia, wykresy, paski postępu, porównania A vs B, ikony),
-  3. Powrót do mówcy na puentę.
+- **Obowiązkowa sekwencja układu:**
+  1. **Split 50/50 w pionie, bez ramek:** na górnej połowie animacja lub działający diagram, na dolnej mówca; krótkie napisy przy linii podziału, nie na twarzy. To jednoczesny obraz, nie naprzemienne plansze i pełnoekranowa twarz.
+  2. **Ta sama animacja na pełnym ekranie:** przy zwrocie górny panel płynnie zajmuje cały kadr. Głos trwa, diagram pokazuje zmianę stanu i ma dość miejsca, żeby ją odczytać.
+  3. **Powrót do 50/50 na puentę:** wraca dolny kadr mówcy, u góry zostaje wynik animacji. Po puencie wyświetl uzgodnione CTA na górnym panelu; nie odcinaj twarzy planszą końcową. Utrzymaj CTA czytelne przez ok. 2 sekundy, poza interfejsem platformy.
+- Sprawdź w próbnym wideo oba przejścia i widoczność CTA. Same pełnoekranowe karty tekstowe bez splitu nie zaliczają tego wariantu. Nie odwzorowuj przycisków platformy ani cudzych logotypów z referencji.
 - **Dostępne palety kolorów (`Clip2VariantE.tsx`):**
   - `cyan` (oryginalny ciemny granat + elektryczny błękit)
   - `amber` (głęboki grafit + bursztynowy pomarańcz — bardziej ciepły, „podcastowy”)

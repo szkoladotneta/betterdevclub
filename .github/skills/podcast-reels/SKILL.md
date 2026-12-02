@@ -11,19 +11,25 @@ Ten skill przeprowadza powtarzalny workflow od surowego nagrania Riverside (`192
 
 ---
 
-## Krok 1: Zbierz wejście i wybierz „dopaminkowe” fragmenty
+## Krok 1: Uzgodnij styl, zbierz wejście i wybierz fragment
 
-1. Ustal:
+1. **Zapytaj o styl przed montażem lub renderem**, chyba że użytkownik już wskazał styl dla tej rolki. Pokaż 2–3 pasujące opcje z [`styles/README.md`](styles/README.md), krótko wyjaśnij różnice i wskaż rekomendację. Nie wybieraj stylu za użytkownika: `retro-8bit-v2` możesz polecić, ale nie stosuj go bez potwierdzenia. Dopóki użytkownik nie wybierze stylu, możesz analizować transkrypcję i proponować fragmenty, ale nie zaczynaj montażu ani renderu, także próbnego.
+2. Ustal:
    - numer odcinka i plik transkrypcji (`transcriptions/XXX.json`),
-   - ścieżkę do pełnego nagrania wideo (`*.mp4`, układ Riverside 50/50: lewa połowa = Piotrek, prawa połowa = Kajetan),
-   - preferowany styl z `styles/README.md` (domyślnie **`retro-8bit-v2`**).
-2. Jeśli użytkownik nie wskazał konkretnego momentu, przeanalizuj transkrypcję i zaproponuj **3–4 najlepsze kandydatury** ocenione przez **5 filtrów dopaminkowych**:
-   - **Hook w pierwszych 2 sekundach** — od razu kontrowersja, mocna teza albo konkretna sytuacja bez „cześć, dzisiaj porozmawiamy o…”.
+   - ścieżkę do pełnego nagrania wideo (`*.mp4`, układ Riverside 50/50: lewa połowa = Piotrek, prawa połowa = Kajetan).
+3. Jeśli użytkownik nie wskazał konkretnego momentu, przeanalizuj transkrypcję i zaproponuj **3–4 najlepsze kandydatury** ocenione przez **5 filtrów dopaminkowych**:
+   - **Hook zrozumiały w pierwszych 2 sekundach** — widz ma wiedzieć, o co chodzi i co jest stawką. Samo rozpoczęcie zdania w pierwszej klatce nie wystarcza. Jeśli kluczowe słowo pada za późno, zaproponuj krótszy autentyczny cytat, późniejszą ripostę jako cold open albo krótki tekst zdradzający stawkę od pierwszej klatki. Odróżnij tekst redakcyjny od cytatu i nie zmieniaj sensu wypowiedzi.
    - **Napięcie / zwrot akcji (pattern interrupt)** — absurd z branży IT, zderzenie oczekiwań z rzeczywistością, puenta albo riposta współprowadzącego.
    - **Gęstość i rytm (20–45s idealnie, max 60s)** — można i warto robić agresywne **jump-cuty** (wycinać pauzy, dygresje i „yyy/eee”), żeby utrzymać tempo.
    - **Relatable dla devów** — problem, który każdy programista zna z własnej firmy (konsulting, AI, legacy, estymacje, rekrutacja, architektura).
    - **Potencjał na komentarze** — widz chce dopisać własną historię lub się pokłócić w komentarzach.
-3. Przed montażem pozwól użytkownikowi wybrać fragment (lub potwierdzić cięcia).
+4. Przed przejściem do montażu upewnij się, że użytkownik wybrał styl i fragment (lub potwierdził cięcia).
+
+### Rozpisz rytm, zanim wybierzesz efekty
+
+- Rozpisz odcinek po cięciach jako **hook → komplikacja → zwrot → puenta**. Dla każdego momentu podaj orientacyjny timestamp, co widz usłyszy i co obraz doda do wypowiedzi. Gdy wybrany fragment nie ma własnego zwrotu lub puenty, zaproponuj inne wejście w ten sam fragment, zamiast maskować problem efektami.
+- Zbuduj 2 różne otwarcia w wybranym stylu, gdy najlepszy hook nie jest oczywisty; różnicuj kolejność materiału lub sposób pokazania stawki, nie kolor. Pokaż krótkie podglądy do wyboru przed renderem całej rolki. Pierwszą próbę oceń z dźwiękiem i bez: czy po 2 s wiadomo o czym jest rolka, a po 5–8 s zaszło coś, co zmienia sytuację? Jeśli nie, zmień wejście albo cięcie.
+- Szybki montaż ma podbijać znaczenie: użyj zmiany planu, reakcji rozmówcy, ruchu grafiki albo akcentu dźwiękowego na konkretnym słowie, zmianie stawki lub ripoście. Nie dokładaj dekoracji dla samej częstotliwości. Zachowaj napisy dialogowe dla widzów bez dźwięku, ale nie powtarzaj tych samych zdań dodatkowo na planszach. Na puencie zostaw miejsce na reakcję; nie podkręcaj mimiki przez losowe sklejanie.
 
 ---
 
@@ -93,7 +99,9 @@ Sprawdzony domyślny wariant dla stylu `retro-8bit-v2`:
 
 ---
 
-## Krok 5: Szybka weryfikacja 3 klatek (OBOWIĄZKOWA przed pełnym renderem)
+## Krok 5: Sprawdź rytm otwarcia i 3 klatki kontrolne przed pełnym renderem
+
+Obejrzyj próbne otwarcie jako wideo, nie tylko klatki. Gdy styl i klip już wybrano, sprawdź też przejście do zwrotu i puenty z dźwiękiem. Kontrola klatek nie weryfikuje tempa, naturalności cięć ani tego, czy grafika pojawia się na właściwym słowie.
 
 Zanim zmarnujesz 2–3 minuty na pełny render, wyrenderuj **3 kontrolne klatki PNG** (`remotion still`) i obejrzyj je wizualnie:
 1. Klatka z **Piotrkiem** (sprawdź: napisy nie wchodzą na usta/brodę, górna scena czytelna).
