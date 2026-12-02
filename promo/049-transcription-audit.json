@@ -1,0 +1,387 @@
+{
+  "source": "Riverside ASR — sesja #49 (surowy JSON poza publiczną gałęzią)",
+  "sourceSha256": "f315bd7b2e1b53734dac06924e3842049ec7ab1454543a317e6119dcac7053aa",
+  "speakerNormalization": {
+    "Kajetan": "Kajetan Duszyński"
+  },
+  "changes": [
+    {
+      "time": "00:00",
+      "before": "Cześć Piotrek!",
+      "after": "Cześć, Piotrek!",
+      "count": 1,
+      "regex": false
+    },
+    {
+      "time": "00:01",
+      "before": "Przez Kajpek. Słuchaj, rekrytujesz back-endowcą. i zadanie jest.",
+      "after": "Cześć, Kajtek. Słuchaj, rekrutujesz backendowca i zadanie jest:",
+      "count": 1,
+      "regex": false
+    },
+    {
+      "time": "00:01",
+      "before": "No i teraz pytanie do ciebie.",
+      "after": "No i teraz pytanie do ciebie:",
+      "count": 1,
+      "regex": false
+    },
+    {
+      "time": "00:18",
+      "before": "No nie, no stary, no harry miała jawny zaznaczone, być dodać indeks.",
+      "after": "No nie, stary, HR miała jawnie zaznaczone: „dodać indeks”.",
+      "count": 1,
+      "regex": false
+    },
+    {
+      "time": "00:27",
+      "before": "To se te hry zatrudni w takim razie",
+      "after": "To se ten HR zatrudnij w takim razie",
+      "count": 1,
+      "regex": false
+    },
+    {
+      "time": "00:27",
+      "before": "rozmowę, której da się",
+      "after": "rozmowę, w której da się",
+      "count": 1,
+      "regex": false
+    },
+    {
+      "time": "01:22",
+      "before": "Jak rotujesz kogokolwiek z IT",
+      "after": "Jak rekrutujesz kogokolwiek z IT",
+      "count": 1,
+      "regex": false
+    },
+    {
+      "time": "01:22",
+      "before": "narzędzia AI-owych",
+      "after": "narzędzi AI-owych",
+      "count": 1,
+      "regex": false
+    },
+    {
+      "time": "02:06",
+      "before": "\\b(?:Ejaja|EJAJA|ej, ej|AI\\'a)\\b",
+      "after": "AI",
+      "count": 1,
+      "regex": true
+    },
+    {
+      "time": "03:04",
+      "before": "\\b(?:Ejaja|EJAJA|ej, ej|AI\\'a)\\b",
+      "after": "AI",
+      "count": 1,
+      "regex": true
+    },
+    {
+      "time": "03:07",
+      "before": "\\b(?:Ejaja|EJAJA|ej, ej|AI\\'a)\\b",
+      "after": "AI",
+      "count": 3,
+      "regex": true
+    },
+    {
+      "time": "06:29",
+      "before": "\\btych LID-ów\\b",
+      "after": "tych leadów",
+      "count": 1,
+      "regex": true
+    },
+    {
+      "time": "08:41",
+      "before": "z tego żary to z początku",
+      "after": "z tego żartu z początku",
+      "count": 1,
+      "regex": false
+    },
+    {
+      "time": "08:41",
+      "before": "\\brekrytowałem\\b",
+      "after": "rekrutowałem",
+      "count": 1,
+      "regex": true
+    },
+    {
+      "time": "09:10",
+      "before": "\\brekwestów\\b",
+      "after": "requestów",
+      "count": 2,
+      "regex": true
+    },
+    {
+      "time": "09:10",
+      "before": "\\bcash-le\\b",
+      "after": "cache źle",
+      "count": 1,
+      "regex": true
+    },
+    {
+      "time": "12:38",
+      "before": "\\bbandlowania e-questów\\b",
+      "after": "bundlowania requestów",
+      "count": 1,
+      "regex": true
+    },
+    {
+      "time": "13:26",
+      "before": "\\bsolid\\b|\\bSolid\\b",
+      "after": "SOLID",
+      "count": 2,
+      "regex": true
+    },
+    {
+      "time": "14:53",
+      "before": "\\bsolid\\b|\\bSolid\\b",
+      "after": "SOLID",
+      "count": 2,
+      "regex": true
+    },
+    {
+      "time": "14:53",
+      "before": "\\bsolidu\\b",
+      "after": "SOLID-u",
+      "count": 1,
+      "regex": true
+    },
+    {
+      "time": "14:53",
+      "before": "\\blist of substitution principle\\b",
+      "after": "Liskov Substitution Principle",
+      "count": 1,
+      "regex": true
+    },
+    {
+      "time": "14:53",
+      "before": "\\binterface segregation principle\\b",
+      "after": "Interface Segregation Principle",
+      "count": 1,
+      "regex": true
+    },
+    {
+      "time": "15:30",
+      "before": "Naprawdę mnie przejazasz.",
+      "after": "Naprawdę mnie przerażasz.",
+      "count": 1,
+      "regex": false
+    },
+    {
+      "time": "15:53",
+      "before": "\\bC-Sharpie\\b|\\bCiszaipie\\b",
+      "after": "C#",
+      "count": 2,
+      "regex": true
+    },
+    {
+      "time": "15:53",
+      "before": "\\bw Java\\b",
+      "after": "w Javie",
+      "count": 1,
+      "regex": true
+    },
+    {
+      "time": "16:41",
+      "before": "Człowiek był wcześniej niż w Ciszaipie, znaczy Soen.",
+      "after": "[Niewyraźny wtręt o C# — do odsłuchu.]",
+      "count": 1,
+      "regex": false
+    },
+    {
+      "time": "16:50",
+      "before": "\\bsolid\\b|\\bSolid\\b",
+      "after": "SOLID",
+      "count": 2,
+      "regex": true
+    },
+    {
+      "time": "16:50",
+      "before": "\\bjava\\b",
+      "after": "Java",
+      "count": 1,
+      "regex": true
+    },
+    {
+      "time": "17:13",
+      "before": "Dobre, ja",
+      "after": "Dobra, ja",
+      "count": 1,
+      "regex": false
+    },
+    {
+      "time": "17:13",
+      "before": "u ciebie owlał",
+      "after": "u ciebie oblał",
+      "count": 1,
+      "regex": false
+    },
+    {
+      "time": "18:25",
+      "before": "\\bmikroservis\\b",
+      "after": "mikroserwis",
+      "count": 1,
+      "regex": true
+    },
+    {
+      "time": "18:25",
+      "before": "\\bbounded konteksty\\b",
+      "after": "bounded contexts",
+      "count": 1,
+      "regex": true
+    },
+    {
+      "time": "19:11",
+      "before": "To było takie pytanie, które... sprawdzało",
+      "after": "To było takie pytanie, które sprawdzało",
+      "count": 1,
+      "regex": false
+    },
+    {
+      "time": "19:11",
+      "before": "\\bHttp klienta\\b|\\bHTTP klienta\\b",
+      "after": "HttpClienta",
+      "count": 4,
+      "regex": true
+    },
+    {
+      "time": "19:11",
+      "before": "\\bdotnecie\\b",
+      "after": ".NET",
+      "count": 1,
+      "regex": true
+    },
+    {
+      "time": "19:11",
+      "before": "\\bM Banku Relegro\\b",
+      "after": "mBanku, Allegro",
+      "count": 1,
+      "regex": true
+    },
+    {
+      "time": "19:11",
+      "before": "\\bM Banku\\b",
+      "after": "mBanku",
+      "count": 1,
+      "regex": true
+    },
+    {
+      "time": "23:27",
+      "before": "\\bzakodułujesz\\b",
+      "after": "zakodujesz",
+      "count": 1,
+      "regex": true
+    },
+    {
+      "time": "23:27",
+      "before": "\\bzakodułować\\b",
+      "after": "zakodować",
+      "count": 1,
+      "regex": true
+    },
+    {
+      "time": "23:51",
+      "before": "instruktury danych.",
+      "after": "I struktury danych.",
+      "count": 1,
+      "regex": false
+    },
+    {
+      "time": "23:52",
+      "before": "i struktury danych równa się programu.",
+      "after": "I struktury danych, równa się programy.",
+      "count": 1,
+      "regex": false
+    },
+    {
+      "time": "23:52",
+      "before": "\\b(?:Ejaja|EJAJA|ej, ej|AI\\'a)\\b",
+      "after": "AI",
+      "count": 4,
+      "regex": true
+    },
+    {
+      "time": "23:52",
+      "before": "\\bArgorytmy plus struktury danych równa się programu\\b",
+      "after": "„Algorytmy + struktury danych = programy”",
+      "count": 1,
+      "regex": true
+    },
+    {
+      "time": "25:40",
+      "before": "\\bskrapę\\b",
+      "after": "scraper",
+      "count": 2,
+      "regex": true
+    },
+    {
+      "time": "26:19",
+      "before": "\\bkostingiem\\b",
+      "after": "costingiem",
+      "count": 1,
+      "regex": true
+    },
+    {
+      "time": "26:19",
+      "before": "\\bkotowania\\b",
+      "after": "kodowania",
+      "count": 1,
+      "regex": true
+    },
+    {
+      "time": "28:06",
+      "before": "Odrzucie ma. Odrzucie ma. Zniechęcie ma.",
+      "after": "Odrzucimy. Odrzucimy. Zniechęcimy.",
+      "count": 1,
+      "regex": false
+    },
+    {
+      "time": "32:18",
+      "before": "\\bcywiki\\b",
+      "after": "CV",
+      "count": 1,
+      "regex": true
+    },
+    {
+      "time": "32:18",
+      "before": "\\brekretacja\\b",
+      "after": "rekrutacja",
+      "count": 1,
+      "regex": true
+    },
+    {
+      "time": "33:48",
+      "before": "\\brekrytują\\b",
+      "after": "rekrutują",
+      "count": 1,
+      "regex": true
+    },
+    {
+      "time": "35:10",
+      "before": "\\bsucher\\b",
+      "after": "suchar",
+      "count": 1,
+      "regex": true
+    },
+    {
+      "time": "35:31",
+      "before": "metodą kopiego pasta",
+      "after": "metodą copy-paste",
+      "count": 1,
+      "regex": false
+    },
+    {
+      "time": "35:31",
+      "before": "że one się tam gdzieś rekreują u mnie w firmie i czy ja bym ich nie poleciał",
+      "after": "że się rekrutują do mnie do firmy i czy bym ich nie polecił",
+      "count": 1,
+      "regex": false
+    },
+    {
+      "time": "39:10",
+      "before": "\\b(?:Ejaja|EJAJA|ej, ej|AI\\'a)\\b",
+      "after": "AI",
+      "count": 1,
+      "regex": true
+    }
+  ]
+}

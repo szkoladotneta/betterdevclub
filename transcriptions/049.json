@@ -1,0 +1,344 @@
+{
+  "transcript": [
+    {
+      "speaker": "Kajetan Duszyński",
+      "time": "00:00",
+      "text": "Cześć, Piotrek!"
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "00:01",
+      "text": "Cześć, Kajtek. Słuchaj, rekrutujesz backendowca i zadanie jest: Endpoint zwolnił. Kandydat cię pyta, czy problem występuje tylko pod obciążeniem. No i teraz pytanie do ciebie: Dałeś mu punkty czy nie?"
+    },
+    {
+      "speaker": "Kajetan Duszyński",
+      "time": "00:16",
+      "text": "No myślę, że tak."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "00:18",
+      "text": "No nie, stary, HR miała jawnie zaznaczone: „dodać indeks”. Jak tego nie powiedziałeś, to fail."
+    },
+    {
+      "speaker": "Kajetan Duszyński",
+      "time": "00:27",
+      "text": "To se ten HR zatrudnij w takim razie, a my dzisiaj porozmawiamy o tym, jak ułożyć rozmowę, w której da się zauważyć dobrego dewelopera, nawet jeśli nie odpowiada według klucza, bo pamiętajmy, że ta rekrutacja to jednak nie jest matura, tylko jest to coś innego, co powinno, a przynajmniej mamy nadzieję, że będzie sprawdzać coś więcej niż to, czy potrafimy... zinterpretować wiersz, tak jak panowie egzaminatorzy. Pozdrawiam wszystkich, których znam, którzy układali zadania na maturę i którzy sprawdzali matury, a dzisiaj sobie porozmawiamy o tym, co w życiu może się przydać. Piotrek, bo czy uważasz, może zaczniemy po prostu od prostego pytania, czy uważasz, że rekrutacja teraz w dobie AI powinna się zmienić?"
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "01:22",
+      "text": "Tak, uważam, że powinna się zmienić, co nie oznacza, że inne rzeczy sprawdzam. To trudne, Uważam, że powinna się zmienić, ponieważ część rzeczy, które w tej chwili masz... O, dobra, proste pytanie. Jak rekrutujesz kogokolwiek z IT, to pozwolisz mu używać narzędzi AI-owych podczas rozmowy kwalifikacyjnej czy nie?"
+    },
+    {
+      "speaker": "Kajetan Duszyński",
+      "time": "01:31",
+      "text": "OK, to rozwiń, bo to... no... To zależy. Znowu można odpowiedzieć, to zależy."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "01:59",
+      "text": "Super, piękny konsultant, dobrze, Na konsultanta właśnie zostałaś przyjęta."
+    },
+    {
+      "speaker": "Kajetan Duszyński",
+      "time": "02:06",
+      "text": "A dziękuję bardzo. Nie no, to zależy tak naprawdę, zależy właśnie co chcemy na tej rekrutacji sprawdzić i w jaki sposób chcemy to sprawdzać, bo czasami wydaje mi się, albo może zależy w której części tej rekrutacji, bo czasami sprawdzamy rzeczy, jakby sprawdzamy w wiedzę realnie kandydata, bo pomimo tego, że bardzo nie lubię sprawdzać, sprawdzać jakby czy zna definicję. ale lubię czasami zapytać o jakieś rzeczy, żeby zobaczyć, czy ktoś rozumie to, co tworzymy, to, czego używa. I w takiej sytuacji nie chciałbym, żeby używał AI do tego, żeby mu podpowiedział jakąś odpowiedź, oczywiście. Natomiast jeżeli mielibyśmy jakieś zadań... Dobrze."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "02:55",
+      "text": "Człowiek, zatrzymam cię, zatrzymam cię na chwilę. Dobra, a 5 lat temu pozwoliłbyś używać Google'a wszędzie? Czy też byś, jak gdyby..."
+    },
+    {
+      "speaker": "Kajetan Duszyński",
+      "time": "03:04",
+      "text": "Tak, tak, znowu w tym... Nie, nie, nie, nie, poczekaj, nie, nie, nie, mi o to, właśnie w tych częściach, których teraz pozwoliłbym użyć AI, to 5 lat temu pozwoliłbym użyć Google'a. O."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "03:07",
+      "text": "Czyli Google jest OK, a AI już nie. OK. Dobra, okej, dobra. Ja przyznam Ci się szczerze, że u mnie długo to się zmieniało i doszedłem do wniosku, że mi jest wszystko jedno. W sensie takim, nie, znaczy poza culture fitem, nie, czyli testem psychologicznym, którym nie biorę udziału z reguły, nie, jak gdyby, nie, to nie jest moja część, żeby, żeby sprawdzić, czy człowiek pasuje, nie pasuje, nie, w sensie to jest ten jedyny moment, kiedy rzeczywiście potrzebuję, ale to jest rozmowa miękka. Nie, jak brałem w niej udział, to to jest rozmowa miękka, to powiem ci, że ja zresztą w dwiem skrócie mi jest wszystko jedno. Zresztą czy on ma ten laptop, czy nie ma tego laptopa, czy używa Google'a, tam komórkę, whatever. Nie, potrzebuje wygooglać, nie Google'a, potrzebuje zapytać AI, niech pyta AI. Dla mnie to, że człowiek już wie, o co chce spytać, bo oczywiście może nagrać moje pytanie, nie, ale to... To od razu, to od razu wiem, że już jest źle, nie? W sensie to jest wystarczające, nie? Nie? Oczekuję, znaczy dawno temu, przyznam szczerze, że się sam przyjechałem, sam byłem w grużnych głupie rozmowy w swoim życiu, miałem taki etap, że bardzo dużo byłem jakoś na rozmowy wzywany. Ty też z tego co wiem, więc zaraz sobie pogadamy jak to u Ciebie wyglądało, nie? Ale ja doszedłem w tym momencie do wniosku, niech kandydat ma jak najbardziej co mu odpowiada. Niech robi na tym, nie? sensie wszystko mi jedno, czy mu tam AI podpowiada, czy mu nie podpowiada. Bo jak on wie, o co pytać, to to już jest spoko. Pewnie miałbym opór na tej zasadzie, co, boże, sam się kiedyś śmiałeś, że sam zrobiłem takie narzędzie do nasłuchiwania rozmów i ono tam od razu ci podpowiadało odpowiednie pytanie, kontekst i coś tam, nie? Czyli wolałbym chyba tego człowieka widzieć, a nie załatwiać tego przez kamerkę. No bo wtedy chciałbym rozumieć co on, jak gdyby, sensie chciałbym, żeby to się nie działo automatem, nie? W sensie nie chciałbym, żeby to się nie działo automatem, że ja zadaję pytanie na słuchujący program, kiedyś nazywał się Site Promptr, ale już nie ma tej domeny, więc, więc jak gdyby już zginęła, więc Site Promptr nasłuchiwał i Site Promptr ci wyświetlał na ekranie, co masz odpowiedzieć albo jakie pytanie masz zadać, nie? I to już chyba nie. sensie to jest fajne, jak umiesz to używać w pracy. Przyznam szczerze, że bardzo często ja używam Teamsu, więc M365 Copilot wbudowany w Teamsy jest moim przyjacielem i potrafię się na spotkaniu spytać, gdzie my dokładnie jesteśmy, ale rozmowa kwalifikacyjna to już chyba nie. Ale z drugiej strony wszyscy rekrutarze, którymi jak gdyby gadam prywatnie, zawodowo, mówił, że oni w praktyce wszyscy podały kandydatów. Nie wiem po co, ale pytałem. Znaczy jest im łatwiej, no nie oszukujmy się, jest im łatwiej potem, bo to bym musiał robić ręcznie."
+    },
+    {
+      "speaker": "Kajetan Duszyński",
+      "time": "06:29",
+      "text": "Dobrze, to ja zaraz do tego wrócę, ale zanim przejdziemy dalej, to jeżeli Ty drogi widzu masz jeszcze opór, jak Piotrek, ale do zasubskrybowania naszego kanału, to zapraszamy do tego, żeby teraz kliknąć subscribe, like i dzwoneczek i wszystko co tam jest możliwe, żeby nie ominęła Ci w przyszłości żadna rozmowa. Koniec autopromocji i wracam do tego co mówiłeś. Jestem, ja też nagrywam praktycznie wszystkie rozmowy. w tej chwili i nagrywam właśnie je po to, żeby nie robić notatek, żeby nie musieć zapamiętywać tak naprawdę tego, co kandydat powie i też w związku z tym pytam za każdym razem, czy mogę nagrać i co więcej, nawet mam od siebie z firmy pozwolenie, że jeżeli ktoś nie pozwoli mi na to, żebym nagrywał, to mogę go zdyskwalifikować. Doszliśmy do tego etapu już. To, co chciałem tak realnie powiedzieć, to właśnie, ja też najróżniejsze rzeczy sprawdzam i bardzo nie lubię takich oczywiście sztampowych rozmów rekrutacyjnych, których jest jakieś tam pytanie, odpowiedź, tylko w większości rekrutuję seniorów tych leadów i osób bardziej tam powyżej tego poziomu, nazwijmy to L4 i to są zazwyczaj osoby, które mają przynajmniej te 8... dziewięć lat doświadczenia i nie wyobrażam sobie, że miałbym tego człowieka pytać właśnie o jakieś takie banały. Zawsze wolę porozmawiać o jego doświadczeniu, zawsze wolę porozmawiać o tym, jakie problemy rozwiązywał i w związku z tym nigdy nie widzę potrzeby, znaczy wydaje mi się, że Moi kandydaci nie widzą nawet potrzeby do tego, żeby używać Google'a, bo ja nie pytam właśnie o definicje, ja nie pytam o rzeczy takie zupełnie standardowe. To musisz mi pokazać jeżeli jesteś u mnie kandydatem, to musisz mi pokazać, w jaki sposób rozwiązywałeś do tej pory problemy. I to nie są problemy konkretne."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "08:41",
+      "text": "to ja to poczekaj, a ja cię zatrzymam, a masz ulubione pytanie? Bo ja mogę od razu powiedzieć, jak nie masz, to trzeba pomyśleć, to ja mogę powiedzieć swoje. Bo ja mam pytanie, ja mam pytanie z tego żartu z początku. Ja naprawdę pytam ludzi, jak gdyby niezależnie od tego, być może to nie do końca działa przy frontendowcu, ale jak gdyby ja frontendowca naprawdę już dawno nie rekrutowałem, ale być może przy frontendowcu zadałbym bardzo podobne pytanie."
+    },
+    {
+      "speaker": "Kajetan Duszyński",
+      "time": "08:49",
+      "text": "No dawaj."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "09:10",
+      "text": "I naprawdę potrafię pytać kandydatów, to główne pytanie techniczne, niezależne od poziomu, przychodzi szef i mówi ci, że wolno ci działa endpoint. Co robisz? I to jest jakby dla mnie temat rzeka, No bo jak gdyby, jak gdyby wiesz, i to coś, żeśmy zażartowali, nie? Bardzo szybko ludzie dochodzą do tego, to może być problem z bazą danych. Ja od razu mówię, że ja będę słuchał, jak dojdzie kandydat do jakiegoś miejsca, to będę mówił, to nie to, nie udało się, jak gdyby próbujemy dalej. Często kandydacie dochodzą właśnie do bazy danych, tam wchodzimy nagle, potrafimy wejść w indeksy. albo nie w indeksy, nie i się nagle okazuje czy ktoś rozumie indeksy albo nie rozumie indeksu, sam tam wchodząc, nie? To nie jest tak, że ja w ogóle, ja w ogóle, ja tylko pytam kontrolnie, jak gdyby w którymś momencie, jak już widzę, że płyniemy, to mówię, nie, spoko, nie? Jak gdyby ja też wielu rzeczy nie wiem, to zawsze ta opowieść na starcie jest pyta, że sprawdzamy szerokość i głębokość, nie? W sensie, jak gdyby szerokość i głębokość. Nie? I to pytanie pozwala mi przejść przez cały stos, nie? Przez bazę danych. Wpróą ludzi potrafi wejść w bazę danych bardzo głęboko, po czym się wyłączy, że np. nie wiedzieć, co to jest indeks. Nie to, że nie mówię o słowa indeks, tylko że nagle nie potrafię opowiedzieć, co to robi, na co to wpływa. Na jakie operacje wpływa indeks? Bo wszyscy mówią, że dodać indeks, to moje standardowe pytanie potrafi być, no to fajnie, to dlaczego nie dokładamy indeksu wszędzie? I nagle ludzie... I to jest jakiś stres. Więc pytanie czasami AI, jak Google, czy cokolwiek, wiem, że ludziom pomaga. Bardzo rzadko ktoś chce z tej opcji skorzystać. Mam wrażenie, że ludzie się... Nie chcę powiedzieć, że boją. Ale powiedzmy, że boją. Wstydzą się przyznać do swojej niewiedzy. Więc to też jest jakaś tam reakcja. Wiesz, tam są kwestie tego, że a to może kod źle działa, a może jest kolejka na... serwerze, niedługo u mnie to był IIS, ale cała szczęście już nie muszę IIS-a nigdy dotykać, więc tam się pojawiały inne serwery. Nie, ale tam też potrafi być kolejka requestów. Czy nagle ludzie zaczynają kombinować, że w kodzie może coś jest nie tak, że tam wątki zasuwają. wiesz, sam ta osoba odpowiadająca, to jest strasznie fajne, jak to się obserwuje. W większości ludzi całkiem nieźle radzi, bardzo dużo z ciebie potrafi wyjść. Bo sam pokazujesz gdzie są twere mocne, gdzie są twere słabe strony. I wiesz, na przykład nie wiem tam, nawet jak pytasz juniora czy seniora, to wiadomo po prostu oczekujesz innego poziomu odpowiedzi, ale tak naprawdę u seniora możesz dodać pytanie, no dobra, a jak miałeś taki problem, to co próbowałeś z nim zrobić? U juniora z reguły nie pytasz, no bo zakładasz, że tam możesz go spytać, on mówi, a nigdy jeszcze nie miałem, to mówisz, no to super. Fajnie, masz na to pomysły, fajnie, że wiesz jak to zrobić i jedziemy dalej. To się pewnie dowiesz, co może pójść nie tak, jak masz serwis, który zasuwa 300 requestów na sekundę i gdzieś tam cache źle działa. Dzień dobry, witamy. Albo infrastruktura nie do końca domaga, bo coś tam poszło."
+    },
+    {
+      "speaker": "Kajetan Duszyński",
+      "time": "12:16",
+      "text": "To jak przyjdziesz do nas, to będziesz miał te problemy."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "12:38",
+      "text": "Więc wiesz, więc to jest takie moje i powiem ci, że długo dochodziłem do tego pytania. Się śmieję, że parę lat do niego dochodziłem, ale jak już do niego doszedłem, to mówię. No front-endowca, znaczy nigdy nie rekrutowałem człowieka od aplikacji mobilnych, bo ja się na tym nie znam, sam bym olał. Natomiast nawet myślę, że na front-endzie jak zaczniesz pytać właśnie o to, że z tyłu ona ci wolno chodzi i co ci front-endowiec zacznie mówić, to też wydaje mi się całkiem, całkiem właśnie... nie zakonam, że on nie będzie mi opowiadał o indeksach w bazie danych, chociaż może i opowie, ale np. właśnie o kwestii renderowania tego, kwestii bundlowania requestów, to tam naprawdę wiele rzeczy może dodać, bo jak ktoś wpadnie w CDN, a słuchaj, o to dopiero zaczyna się być fajna rozmowa."
+    },
+    {
+      "speaker": "Kajetan Duszyński",
+      "time": "13:26",
+      "text": "OK, mam wrażenie, że ja bardzo podobnie podchodzę, tylko trochę od innej strony, bo ja każdą rozmowę tak naprawdę zaczynam od tego, żeby kandydat opowiedział mi trochę o sobie. To znaczy opowiedział mi o swoim doświadczeniu. On zaczyna wtedy opowiadać o projektach. Ja zwykle jakiegoś jednego projektu staram się w miarę świeżego przyczepić i zaczynam drążyć. Drążyć faktycznie, czy miał jakieś tam problemy, czy jakoś tam je rozwiązywali i tak dalej i tak dalej. I dochodzimy faktycznie do tego samego. że on mi zaczyna opowiadać w takiej sytuacji, można by było... znaczy jak rozwiązał dany problem albo jak można by było rozwiązać albo gdzie szukał, to już samo to daje bardzo dużo. Aczkolwiek ja się bardzo też często śmieję z tego, że moim ulubionym chyba pytaniem i tutaj proszę słuchacze, drodzy, wysłuchajcie do końca, zanim przełączycie... na inny odcinek, bo stwierdzicie, że tutaj to są już same populizmy i w ogóle jest bez sensu, bo sobie dziadki zaczynają gadać. Moim ulubionym pytaniem jest pytanie o SOLID. I to najczęściej pytam o SOLID seniora. Nie, nie, nie, nie, spokojnie, spokojnie. To jest bardzo przemyślane, wbrew pozorom, pytanie. Ze względu na to ja..."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "14:40",
+      "text": "Czekajcie, czekajcie, swajb..."
+    },
+    {
+      "speaker": "Kajetan Duszyński",
+      "time": "14:53",
+      "text": "Przepraszam, nie pamiętam z kim rozmawiałem wcześniej. W moim starym podcastie miałem gościa, którym właśnie zeszło nam na SOLID. I to już wiele lat temu otworzyło oczy właśnie na to, jak ja bardzo nie rozumiałem SOLID-u. I jak ja bardzo uważałem SOLID jako coś, czego się powinniśmy nauczyć tylko i wyłącznie na rozmowę rekrutacyjną. Bo jako juniorzy, jako midzi dostawaliśmy to pytanie, trzeba było powiedzieć, co odpowiada za konkretną literkę i ja spokojnie, spokojnie, co odpowiada za konkretną literkę i tam powiedzieć jakąś definicję i najważniejsze, żeby się nie trafiło o Liskov Substitution Principle, bo tego to nikt nie rozumie. Natomiast ja zazwyczaj się pytam o jedną konkretną zasadę, czyli o Interface Segregation Principle."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "15:30",
+      "text": "Naprawdę mnie przerażasz."
+    },
+    {
+      "speaker": "Kajetan Duszyński",
+      "time": "15:53",
+      "text": "i sprawdzam, co człowiek mi powie. Bo jakbyś dostał takie pytanie, to albo jak dostają ludzie takie pytanie, to myślę w 80 % przypadków zaczynają mówić oczywiście o tym, że powinniśmy mieć interfejsy, które są posegregowane, no bo jakżeby inaczej, według funkcjonalności czy według odpowiedzialności, bla, bla, bla i żebyśmy mieli jakieś tam abstrakcje wokół tego wszystkiego naszego, co tam sobie tworzymy. i tak dalej, i tak dalej. Ja tak sobie zaczynam myśleć, kiedyś sobie pomyślałem, OK, zamknęliśmy się w Interface Segregation Principle pod kątem tego, że mamy interfejsy w naszym kodzie, mamy interfejsy w C#, mamy interfejsy nawet w Javie. Ale co? W Java były wcześniej niż w C#, tak, ale jeśli dobrze pamiętam, był rok,"
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "16:41",
+      "text": "[Niewyraźny wtręt o C# — do odsłuchu.]"
+    },
+    {
+      "speaker": "Kajetan Duszyński",
+      "time": "16:50",
+      "text": "w którym były już zasady SOLID, a nie było jeszcze Java. Co prawdopodobnie nie sprawdzałem na wszystkich językach, ale tak, właśnie to było aż tak dawno temu. SOLID był stworzony, znaczy był zdefiniowany zanim pojawiły się interfejsy jako takie w kodzie albo zanim zaczęto je używać dosyć szeroko."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "17:13",
+      "text": "Dobra, ja przyznam szczerze, że jestem przerażony, więc musisz przejść do puenty, bo ja po pierwsze stwierdziłem, że bym u ciebie oblał, bo bym powiedział, że ja nienawidzę interfejsów i nie chcę, żeby były bo większość interfejsów i wszystko psuje, albo bym u ciebie zdał, nie wiem, co teraz się dzieje w twoim mózgu, ale ja potrzebuję do puenty, bo ja tam się boję."
+    },
+    {
+      "speaker": "Kajetan Duszyński",
+      "time": "17:34",
+      "text": "Dobrze, puenta jest taka, że Interface Segregation Principle ludzie zwykle myślą o samym kodzie, a Interface Segregation Principle wcale nie musi odnosić się do kodu. Tak."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "17:44",
+      "text": "No, tak. A, dobra, to to chcesz sprawdzić. Dobrze, to teraz zrozumiałem. To może bym nie oblał."
+    },
+    {
+      "speaker": "Kajetan Duszyński",
+      "time": "17:56",
+      "text": "Uff. Tak, to jest, ale wbrew pozorom, no właśnie, ale wbrew pozorom to jest bardzo często pytanie, które daje też na rozluźnienie, co ciekawe, bo ja często zaczynam sam odpowiadać i patrzę jak człowiek rozumuje, nie, jak człowiek to widzi i zaczynam mu odpowiadać i on mówi, no tak, o tym nie pomyślałem, a faktycznie i zaczyna mi sam opowiadać, że faktycznie, jak sobie weźmiemy na przykład takie mikroserwisy."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "18:09",
+      "text": "No tak, bo..."
+    },
+    {
+      "speaker": "Kajetan Duszyński",
+      "time": "18:25",
+      "text": "to taki mikroserwis też możemy sobie potraktować jako właśnie taki interfejs. I jeżeli mamy dobrze bounded contexts też podefiniowane w DDD, no to one się właśnie z tego wszystkiego i nagle te trybiki zaczynają u ludzi pracować zupełnie inaczej. I właśnie czegoś takiego potrzebuje, żeby te trybiki zaczęły działać."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "18:47",
+      "text": "Ale jednym i w drugim wypadku mam wrażenie, że masz tego AI, masz tego Google, masz cokolwiek co ci jest do szczęścia potrzebne, nic nie zmienia. To jest takie sprawdzenie, którym nic nie zmieniasz, bo to sprawdzasz."
+    },
+    {
+      "speaker": "Kajetan Duszyński",
+      "time": "19:03",
+      "text": "Tak."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "19:11",
+      "text": "Kiedyś rozmawiałem z różnymi rekrutarami, których tam znam, jak gdyby po prostu spoza, nazwijmy to spoza swojej ścieżki zawodowej, w sensie znam ich po prostu, poznałem ich prywatnie, nie, a może to tak, pozdrawiam wszystkich. Z kilkoma rozmawiałem, jak gdyby byłem ciekawy trochę tych procesów, w sensie po prostu się zaciekawiłem. Nie, to to działa fajnie, jak masz określony typ człowieka, nie, w sensie to, to ci daje ci, sfiltruje ci ludzie, którzy potrafią... w takiej sytuacji fajnie zareagować i jak gdyby się rozwinąć. Ja wiem, to jest wada rekrutacji, to drogi słuchaczu, ja serdecznie polecam wszystkim, mówię głośno, to mówię raz na jakiś czas przejdź sobie jakoś rekrutację. Nawet jak się rekrutor spyta, dlaczego przychodzisz do takiej rekrutacji, to podaj mu ten polub. Żeby raz na jakiś czas masz taki zwyczaj, że przechodzisz rekrutację, bo to jest jakiś skill, którego się trza naucznie, niezależnie od tego, jakie byś miał pomoc, co by się nie działo. Wiesz, nawet jak głupio przeczytasz co, ja ci podpowiedziałem, to też poległeś, bo to jest stresująca sytuacja. Jak dobrze prowadzisz tę rozmowę, sensie, jak dobrze zadajesz te pytania. Nie wiem jak to robisz, nie wiem jak ja to robię. U ciebie to jeszcze słyszałem, teraz u siebie to ja jestem zachwycony, ale co myślą ci, którzy byli u mnie na rozmowach, to myślę, że mogą mnie nie lubić. Natomiast musisz dać tę przestrzeń, żeby ta osoba się rozluźniła, miała szansę chwilę potyrybyć. Bo jak to nie zadziała, to nic nie będąc wyciągnąć. Ale idąc dalej, spotkałem się wielokrotnie z takim zadaniem, masz zadanie zakoduj. I to jest na przykład zadanie, które mam wyrażenie, że w dzisiejszych czasach trochę przestało mieć sens. Jak jeszcze 3-4 lata temu to było zadanie, było fajnym zadaniem przed rozmową, nie? sensie, bo to nie było zadanie, to znaczy to było, nie wiem jak inni to stosują, ja jak to stosowałem to było trochę zadanie pod tytułem, żebyśmy mieli z tym kandydatem o czym gadać. Nie żebyśmy, no bo, bo raz na jakiś czas jest tak, że jak mnie na przykład ktoś by zadał pytanie, a co ja robię w pracy, no to ja mówię, no do końca wiem, czy ja mogę o tym mówić. W sensie, nie, nie o wszystkich projektach możesz mówić. Miałem o tym szczęście, że przynajmniej pracuję w firmach, które są jakoś tam znane, ale powiedzmy, wiem, jakbym się nagle zamarzył o rekrutacja do Doliny Krzemowej i powiem im, że pracowałem w mBanku albo w Demancie, no super, dużo im powiedział i jeszcze w Allegro. W Demancie... mBanku, Allegro, taki mam stosfier. Super, ekstra. A ja pracowałem 5, 7 i 8. Albo cokolwiek. Też mi to nic nie powie. Więc to jest trochę taki ten, że kiedyś to zadanie było takim fajną rzeczą, żeby sprawdzić, co ten człowiek robi, czy on pomyśli o tych testach. O jakich testach pomyśli. czy dołoży ten interfejs, się łatwiej testowało, czy może go nie dołożył i będzie miał opowiedź dlaczego go nie dołożył. Bo ta odpowiedź dlaczego go nie dołożył była fajniejsza niż dlaczego pojechał z KOPYTA i go dołożył. Czy na przykład ulubione... Pozdrawiam swoich znajomych z Allegro, czy z Finaya, mieliśmy takie pytanie o HttpClienta. To było takie pytanie, które sprawdzało czy człowiek spotkał z tymi problemami. To nie było pytanie nigdy o to. Nie chcieliśmy, żeby ten kandydat miał opanowanego HttpClienta. Po prostu sprawdzaliśmy, czy człowiek na tyle używał HttpClienta, że po prostu się na nim kilkukrotnie wywalił, bo te sposoby inicjalizacji w .NET, jak wiesz, doskonale karetna się zaczynają, a zmieniły, czy to z wersji na wersji było inaczej i potrafił się kod z źle działać, tylko dlatego, że się HttpClienta źle inicjalizował. Teraz to nie ma dla mnie sensu. Teraz to po prostu nie ma dla mnie sensu, bo..."
+    },
+    {
+      "speaker": "Kajetan Duszyński",
+      "time": "23:23",
+      "text": "Czekaj, stop. Ale czy ty mówisz o zadaniu kodowania na początku rozmowy, a do domu? OK."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "23:27",
+      "text": "Do domu. Nie, do domu. Do domu. Nie, na początku rozmowy to ile zakodujesz? kurna, Ile dasz radę zakodować? No mogę, nie wiem, no mogę ci zadać pytanie, jak posyretować, dobra, dobra, jak zoptymalizować bedrzewo, nie? To mogę ci zadać takie pytanie. Albo pamiętasz, czy to stoi u mnie, ale nie mogę, nie widzę wzrokiem, algorytmy plus program."
+    },
+    {
+      "speaker": "Kajetan Duszyński",
+      "time": "23:51",
+      "text": "I struktury danych."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "23:52",
+      "text": "I struktury danych, równa się programy. „Algorytmy + struktury danych = programy”. Albo pamiętasz tą książkę, polecam ją przeczytać. Teraz słuchacz, ja jej tak polecam ją przeczytać, to jest ważna książka. Nudna, ale ważna. Albo ją pamiętasz, albo nie. Albo było, czy to potrzebne, albo nie. A potem dostajesz zadanie w pracy, przecz, wsunie, przycisk w lewo o 2 piksele. To było zadanie do domu, miałeś czas się przygotować, miałeś szansę przyjść ze swoim kodem i mogliśmy pogadać o tym, jak ty kodujesz, czy miałeś stuprocentowy komfort. Ale dzisiaj, jak ci dam takie zadanie, wrzucisz je... Nie oszukujmy się, wrzuciłbym w AI, wyplułbym mi coś, przejrzałbym trzymającej nogi, wrzuciłbym w drugiego AI, żeby zrobiły review, wrzuciłbym w trzeciego AI, żeby się jeszcze upewnić, że wszystko poszło dobrze. I z czymś takim bym przyszedł sam. To ten facet, nawet jakbym powiedział, że mnie wolno. To bym napsa z ręki i wrzuciłbym w AI i przepisałbym tak, żeby babka z polskiego się nie zorientowała. Nie oszukujmy się. Więc to wypadło."
+    },
+    {
+      "speaker": "Kajetan Duszyński",
+      "time": "25:08",
+      "text": "Jestem... Ja w ogóle mam problemy z zadaniami praktycznymi, bo nigdy nie do końca rozumiałem, co one mają sprawdzać właśnie, bo jeżeli nie dasz odpowiednio dużego zadania, no to się ten człowiek nie wyłoży na nim za bardzo albo wyłoży się na innych elementach, a to czy napisał te testy, czy nie napisał, no to to jest też kwestia... Dla mnie troszeczkę moralna, właśnie w kontekście tego, czy możemy tracić czas kandydata na to, żeby on jeszcze poświęcał dodatkowe ileś tam minut, godzin na to, jeszcze coś tam jeszcze więcej robić."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "25:40",
+      "text": "Nie, nie, Nie. Wiesz co, my żeśmy, ale wtedy, finał, w Allegro, my żeśmy mieli takie zadanie bardzo jawnie określone. sensie ono miało dokładnie konkretne rzeczy, które miało pokreślone, nie było dużo, ale właśnie było powiedziane, masz sprawdzić, zastanów się, jakbyś sprawdził to, zastanów się, jakbyś sprawdził to. Z tego co teraz pamiętam z głowy, nie trzeba było skrapować jakoś stronę i zrobić scraper do strony. Prosty scraper do strony."
+    },
+    {
+      "speaker": "Kajetan Duszyński",
+      "time": "26:19",
+      "text": "Mhm."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "26:19",
+      "text": "chodzący króle po po po internecie. No i gdyby zadanie, które miał o zliczać słowa miał miał zliczać słowa na stronę. I tam jak gdyby ileś po prostu rzeczy wychodziły, właśnie było napisane w zadań, że masz zrobić testy, masz sprawdzić, to masz się zastanowić nad costingiem. No i tam nie było, kodowania tam było wiesz, na w sumie pracy było na 2-3 godziny, nie? Ale pytanie było, czy kandydat to, czy kandydat to zrobi czy nie? No tylko to jest oczywiście. Jak rekrutowaliśmy tak do finał, to większość ludzi miała nas w pompie, bo to nic nie mówiło, bo to był jakiś startup, mała firmka, nie startup, mała firmka. Znaczy to był startup, ale ludzie patrzyły, mała firma, w ogóle nie wpadały na to, że to startup. A jak to miało logo Allegro, to ludzie chcieli się rekrutować do Allegro i byli gotowi poświęcić ten czas. Mówiąc wprost, nie? Jakbym się dzisiaj rekrutował do Ciebie, do Gita, to pewnie bym się nie chciał, ale jakbym się rekrutował, nie wiem, do Microsoftu, Google'a albo innego Netflixa, no to pewnie to mam poczucie, że rekrutuję się do tej dużej firmy, do której chcę się dostać. Akurat nie chcę, żeby to głośno wybrzmiało. I wtedy pewnie jestem gotowy zainwestować, bo to zależy od Twojej motywacji. Nie, to było takie, odsianie motywacji."
+    },
+    {
+      "speaker": "Kajetan Duszyński",
+      "time": "27:45",
+      "text": "I to jest, to jakby, no okej, niech tak będzie i tutaj... Znowu mam wrażenie, że trochę stawiamy pod znakiem zapytania właśnie to, czy przypadkiem w takiej sytuacji nie odrzucimy kogoś albo nie zniechęcimy kogoś, no właśnie, kto mógłby być. No i to jest jakby, ja zawsze miałem trochę ten problem, że możemy..."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "28:06",
+      "text": "Odrzucimy. Odrzucimy. Zniechęcimy."
+    },
+    {
+      "speaker": "Kajetan Duszyński",
+      "time": "28:18",
+      "text": "Czy to właśnie w kwestii naszej, że możemy nie znaleźć tej jednej perełki, bo ją zniechęcimy, czy w ogóle proces nam się przedłuża i tak dalej, bo ja też jakby nie patrzę się od jakiegoś czasu, wywodzę się z tego konsultingu. Wcześniej też z konsultingiem miałem sporo do czynienia. Tutaj liczy się czas, w wielu przypadkach liczy się czas, od kiedy dostaniemy ofertę od klienta do momentu, w którym zatrudnimy człowieka. Musimy tego człowieka przeskanować jak najszybciej. I po prostu na takie rzeczy."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "28:49",
+      "text": "A teraz właśnie ta różnica, wiesz, to jest różnica właśnie firm produktowych, bo firmy produktowe wolą dłużej porykrutować i znaleźć po prostu kandydata, który przejdzie przez to się to. I to się to odrzuca bardzo, ludzi, dobrych ludzi odrzuca, głośno, głośno to mogę powiedzieć. Sporo ludzi na pewno, żeśmy odrzucili w swoim życiu, w tych procesach, których byłem udział, żeśmy odrzucili, którzy się nadawali, ale po prostu coś nie zagrało."
+    },
+    {
+      "speaker": "Kajetan Duszyński",
+      "time": "28:54",
+      "text": "Oczywiście."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "29:18",
+      "text": "i potem mieliśmy te kilka stopni rekrutacji, żeby niestety odsiadć tych, którzy nam nie będą pasowali. I ja się śmierzę, że długo mi to zajęło, uwierz długo mi to zajęło, ale culture fit bardzo często był ważniejszy niż to, jak komuś wiedzą. I żeż my odrzucali na pewno, na pewno sam przyczyniłem się do odrzucenia ludzi, którzy by super pasowali. Pewnie też z drugiej strony, tam parę razów w życiu byłem udział jakiejś rekrutacji, też odpadłem, bo powiedziałem dwa słowa za dużo. Mam taką jedną rekrutację, którą kiedyś przechodziłem, znajomym mnie polecił i dostałem feedback po rozmowie, bardzo generyczny, ja do niego napisałem, wiesz, no weź, powiedz mi naprawdę, o co poszło, a on mi napisał, wez to, dostałaś feedback, że nie umiesz współpracować, nie, tak w chod, nie, to mnie, to mnie zdziwiłeś, nie. No to stałeś, no jak gdyby tam mogłeś powiedzieć dlaczego, to obie, spoko, nie, jak gdyby luz, nie, jak gdyby wyszło. No i właśnie dokładnie na tym odpadłem, nie, że mówię, mówiłem coś na tej rozmowie, co osobia, która mnie przepytywała wedle jakiegoś schematu, zupełnie nie przepasowało, nie, teraz możemy wchodzić w dobrze, źle, nie, ale no, jak gdyby to, czy nie umiem współpracować, bo nie dałem rady w kodowaniu na żywo zadać odpowiednich pytań. No mamy jakąś wątpliwość, ale oni mieli taki schemat, odrzucili mnie, powiedzcie dobrze, że mnie odrzucili, to po prostu się czasem tak zdarza. Nie ma o czym kazać, a to czy bym użył AI, czy bym nie użył AI, chyba nic by nie zmieniło."
+    },
+    {
+      "speaker": "Kajetan Duszyński",
+      "time": "31:00",
+      "text": "No i jakby moje doświadczenia są bardzo podobne, niestety. I też muszę przyznać szczerze, że na pewno kilka razy odrzuciłem ludzi, którzy technicznie byli na takim poziomie, ale wiedziałbym, na przykład zespół, albo wiedziałem, że zespół by się z takim człowiekiem męczył. I jakby też musimy zrozumieć, fakt faktem sytuacja aktualnie na rynku jest jaka jest. To znaczy niestety. No niestety jest taka jaka jest. znaczy nie ma takich czasów, że tak powiem, kiedyś były czasy, teraz już nie ma czasów. Ale faktycznie nie ma aż tyle ofert na ten moment, ile było jeszcze kilka lat temu. Za to jest więcej kandydatów. I tych kandydatów jest..."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "31:32",
+      "text": "Niestety. Jest taka, jest. Niestety."
+    },
+    {
+      "speaker": "Kajetan Duszyński",
+      "time": "31:58",
+      "text": "dużo, ale też nie zawsze są bardzo dobrzy. To też jest takie moje spostrzeżenie, że czasami mówi się o tym, że mamy 100 osób na jedno miejsce. I jak ludzie mają przebić. Ale jak patrzę... No."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "32:18",
+      "text": "No nie, ja ci mogę powiedzieć, ja ci to mogę powiedzieć. Stara zasada z uczelni, Bierzesz CV, wrzucasz do góry, co spadną na biurko z tym i gadasz dalej, Ale taka jest prawda, nie? sensie, ja to głośno powiem, nie? Jak gdyby jakoś tam, było z, no dobra, z pół roku temu trochę z plusem, nie? Jak gdyby firma u nas była jakaś rekrutacja i powiedzmy, że wpadło 100 cywików, no możeśmy przejeżdżali pierwsze 30, nie? Z nich żeśmy wybrali N ludzi z którymi chcieliśmy pogadać. pamiętam wtedy czy z tych N jak gdyby kogoś, ktoś przeszedł dalej czy nie, ale jakby nie przeszedł to wzięlibyśmy kolejne 30 i zobaczyli czy jest tam, aż dobierzemy do N pasujących ludzi z którymi chcemy pogadać powiedzmy 5 czy 7 i nie przejrzymy 300 albo przejrzymy automatem, to na to samo wychodzi."
+    },
+    {
+      "speaker": "Kajetan Duszyński",
+      "time": "33:17",
+      "text": "To prawda, czasami te machiny rekrutacyjne są większe i mamy ludzi, którzy chociażby zadzwonią do tych ludzi, którzy wysłali CV. I czasami właśnie, i to jest, to trzeba sobie też zdać sprawę, że wiele osób odpada na takiej dosłownie dziesięciominutowej rozmowie albo pięciominutowej rozmowie, bo już ktoś stwierdził, że nie, ta osoba nie będzie nam pasowała, bo nie tak się wysławia."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "33:17",
+      "text": "To jest... No tak, oczywiście. No, z wiadomo."
+    },
+    {
+      "speaker": "Kajetan Duszyński",
+      "time": "33:43",
+      "text": "bo coś tam był jakiś gbórowaty albo jakiś inny albo się jąkał albo jakby..."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "33:48",
+      "text": "No wiesz, to na bardzo często, bardzo częsty powód to jest na przykład to, co na pewno wszyscy kojarzycie, nie sprawdzałem wam angielski. Ja się zawsze z tego nabijam, znaczy ja mam, zawsze to mówię, ja mam wschodni akcent, ze wschodniej części, to ja tak do mózg wysięgam, nie, ale ja mam dyplom. z Oxfordu, tam gdzieś tam wisi na ścianie, musiałbym wskazać palcem, nie widać go stąd, ale naprawdę gdzieś tam to coś, co tam wisi na ścianie jest dyplomem z Oxfordu i za każdym razem muszę opowiedzieć się pogodnie. I kiedy spytałem jako szef kryterka o co chodzi, on mówił, no bo to, to jest wiesz, takie bazowe sprawdzenie, czy w ogóle człowiek gada, nie? Chodzi o takie, wiesz, sprawdzenie, czy w ogóle człowiek jest w stanie te trzy zdania po angielsku powiedzieć i okazuje się, że tłum ludzi nie jest w stanie, a rekrutują się do międzynarodowej firmy. A ty potem musisz coś zaprezentować po tym angielsku. Nie jesteś w stanie... Co to był ten dowcip? Że tam trzy słowa trzeba było użyć. Pink, green i yellow, tak? The phone green, green, so I pink it up and say yellow! Tak, o tak, no właśnie. Ale jest pod koniec albo na koniec."
+    },
+    {
+      "speaker": "Kajetan Duszyński",
+      "time": "35:10",
+      "text": "i powinien być suchar na początku. rolkę z tego sobie zrobimy."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "35:18",
+      "text": "No ja... Jak ktoś ma dobre słuchanie na początek, to komentarz."
+    },
+    {
+      "speaker": "Kajetan Duszyński",
+      "time": "35:28",
+      "text": "No tak, ale tak masz rację, jak najbardziej."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "35:31",
+      "text": "Ale to jest taka rzecz, której cię pytają. Gdyby to panie cię pytają o słowa kluczowe, trzeba rozumieć czasami, co odpowiedzieć, panowie trzeba odpowiedzieć. Coraz więcej panów, sumie śmiesznie. Kiedyś preksy byli same panie, a teraz coraz więcej panów, że pytają, o te słowa kluczowe i po prostu musisz te słowa kluczowe spalnić. Bo po co cię przepychać dalej, ty nie spalniasz wymagań. To, że te wymagania są napisane na kolanie. przerwie na lunch i menadżer rekrutując, za pierwszym razem się nie zorientował, co on ma tam wpisać, tylko wyszukał inne ogłoszenie i skopiował metodą copy-paste, ale to nie pasuje, no to też takie przypadki są, nie? I po prostu nie tak. Ale to wracamy do tego, podrzucasz CV? Te, które spadną na biurko, to rozważamy dalej, czy tam jak to ten dowcip z indeksami był, nie? No bo no niestety trochę szczęścia czasem trzeba mieć, a lepiej mieć kolegów znajomych, oni pomogą, przepchną jak coś. przynajmniej przez ten właśnie pierwszy etap, bo to wtedy, to na przykład załatwia pierwszy etap. Jak Cię ktoś poleci, że Ty jesteś spoko, to ta pierwsza rozmowa jest zupełnie inna, bo Ty już masz wewnętrzne polecenie, że jest spoko i teraz nawet zauważyłem, że funkcjonuje taki, nie chcę tego nazwać spamem, ale piszą do mnie na LinkedInie osoby, że się rekrutują do mnie do firmy i czy bym ich nie polecił. Wiesz, taki spam dostaję. Nie wiem, czy ty dostajesz, może nie, ja dostaję, więc to jest śmieszne. Ale chyba zmierzając do brzegu, obaj chyba żeśmy się niestety zgodzili, co jest smutne tym razem, bo obaj uważam, to czy użyjesz AI czy nie użyjesz AI, w zasadzie nie zmienia dużo w tej rozmowie kwalifikacyjnej, a czy niektóre zadania, i to też żeśmy się obaj zgodzili, niektóre zadania wypadną albo wypadły. albo wypadają, Kodowanie na żywo bez sensu. Dajesz, co jesteś ciekaw."
+    },
+    {
+      "speaker": "Kajetan Duszyński",
+      "time": "37:24",
+      "text": "Ja tylko jestem ciekaw. Ja jestem ciekaw, za ile one wypadną, bo tak jak mówię, mam wrażenie, że my mamy jeszcze dosyć specyficzny rodzaj rekrutowania. w ogóle. Znaczy wypracowywaliśmy sobie go też przez lata i mamy coś, wiemy co się sprawdza. Nie wiem, jak jest u ciebie, ale ja mam wrażenie i przepraszam wszystkich kandydatów, których odrzuciłem. Ja odrzucam prawdopodobnie jakieś... 70-80 % kandydatów, którzy do mnie przychodzą. Niestety taka jest prawda, bo ja wybieram tylko tych, co do których jestem pewien, że oni są faktycznie ludźmi, którzy będą robić niesamowitą robotę. I nawet jeżeli człowiek był w miarę jako taki i wiem, że wielu innych firmach sobie poradzi, to ja jakby mam w tej chwili ten komfort, że mogę... Mogę odrzucić człowieka i wybrać sobie faktycznie tylko tych najlepszych."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "38:29",
+      "text": "No teraz to jest super komfort. Nie oszukujmy się. To z drugiej strony teraz jest super komfort. Bo parę lat temu było tak, że jeśli kandydat w miarę leża, to myślę, że albo go wezmę, albo cholera wie, kiedy mi się trafi taki całkiem spoko. A teraz jest tak, że smutne to jest, nie oszukujmy się, że można w Polsce, nie wiem jak jest w innych krajach, ale w Polsce to jest sporo."
+    },
+    {
+      "speaker": "Kajetan Duszyński",
+      "time": "38:33",
+      "text": "Tak."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "38:58",
+      "text": "naprawdę dobrych ludzi na rynku. A ci naprawdę, tacy naprawdę dobrze, to potrafią znać pracę szybciej, znaczy, chwała Bogu, że naprawdę szybko właśnie się cię poznają."
+    },
+    {
+      "speaker": "Kajetan Duszyński",
+      "time": "39:10",
+      "text": "Tak, tak, zgadza się, zgadza się. Ale wracając do tego, co chciałem powiedzieć, my mamy wypracowany jakiś sposób rekrutacji, ale cały czas mam wrażenie, że bardzo zdecydowana większość rekrutacji to są rekrutacje wciąż dosyć sztampowe. Ze względu na to, że firmy bardzo często nie mają pomysłu, nie mają czasu, nie mają umiejętności do tego, żeby odpowiednio zweryfikować. I na takich rekrutacjach... Faktycznie użycie AI z jednej strony kandydatowi może pomóc i z drugiej strony może oszukać tego rekrutera i potem z tego mogą wyjść nie najlepsze rzeczy. ja myślę, że w najbliższych latach absolutnie osobiście nie muszę zmieniać nic w sposobie rekrutowania i nie będę zmieniał nic na pewno w sposobie rekrutowania, ale ogólnie rzecz biorąc chciałbym, żeby coś na rekrutacjach się zmieniło."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "40:09",
+      "text": "Nie, ja jestem przekonany o tym, że dość szybko się zmieni. Wiesz, po prostu takie, żeśmy gadali w tych ostatnich odcinkach. Nie zmieniało się to role, zmieniało się zapotrzebowanie na kandydata. Już, dobra, niby zawsze tak było to w jednym komentarzu dzisiaj, żeż my patrzyłem i się śmiałem, że właśnie, że zawsze trzeba było myśleć i jak gdyby ludzie powinni byli myśleć, ale się okazało, że tłum ludzi w branży nie myślało, nie w sensie nie tak. No i taka jest prawda, nadal próbuję znaleźć tych, którzy myślą i to myślą zgodnie z tym, co twoja firma potrzebuje, a cała reszta dopchniesz kolanem. Jak jeszcze mają te same wartości, mniej więcej rozmierają te wartości, co za problem nauczył człowieka innych rzeczy. Byle by myślał i chciało mu się. Jak wyłuskasz tych, co myślą i co im się chce, done. A pokazanie tego jest strasznie trudne. nie w sensie samemu pokazania tego, że jest się myślącym i ci się chce w godzinę. Jak jeszcze kajetan przyjdzie ze złym dniem albo taki stab przyjdzie w ściekły na cały świat i klący, no to naprawdę jest wyzwanie. Albo tam inna pani, pytająca cię, kim chcesz być za 5 lat. I tym może miłym akcentem słuchaj, za 5 lat my chcemy być znanymi youtuberami, my to już wiemy. więc tak możemy odpowiedzieć. się podobało, to dajcie znać. Jak się nie podobało, tym bardziej dajcie znać. Wszystkie hejterskie komentarze u nas zawsze mile widziane, radują nam na darstę duszka. I co? Widzimy się za tydzień."
+    },
+    {
+      "speaker": "Kajetan Duszyński",
+      "time": "41:54",
+      "text": "Jak zwykle, dzięki za dzisiaj i do zobaczenia."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "41:57",
+      "text": "Trzymajcie się, cześć!"
+    }
+  ]
+}
