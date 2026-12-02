@@ -1,5 +1,75 @@
 [
   {
+    "id": 49,
+    "num": "49",
+    "notPublished": true,
+    "title": "Jak rozpoznać dobrego programistę, gdy każdy ma AI? | Better Dev Club #49",
+    "date": "2026-12-03",
+    "duration": "41:59",
+    "desc": "Endpoint zwolnił. Kandydat pyta, czy problem występuje tylko pod obciążeniem. Dostaje punkt czy odpada, bo w kluczu było „dodać indeks”? Piotrek Stapp i Kajetan Duszyński pokazują, jak prowadzą rozmowy techniczne: Piotrek drąży diagnozę wolnego endpointu, a Kajetan sprawdza, czy kandydat potrafi wyjść poza definicję SOLID i odnieść zasadę segregacji interfejsów do granic usług.\n\nKiedy pozwolić kandydatowi używać AI? Odpowiedź zależy od tego, czy sprawdzasz samodzielne rozumienie, czy pracę z narzędziami. Prowadzący wracają do własnych doświadczeń z zadaniami domowymi, pytają o ich koszt dla kandydata i zastanawiają się, ilu dobrych ludzi można stracić, zanim w ogóle dojdzie do rozmowy technicznej.",
+    "agenda": [
+      "00:00 - [Endpoint zwolnił] Czy kandydat dostaje punkt za dobre pytanie, którego nie ma w kluczu?",
+      "01:22 - [AI na rozmowie technicznej] Kiedy dostęp do narzędzi pomaga sprawdzić umiejętności, a kiedy przeszkadza?",
+      "06:29 - [Rozmowa o doświadczeniu] Dlaczego Kajetan woli drążyć prawdziwe projekty niż odpytywać z definicji.",
+      "09:17 - [Wolny endpoint] Od bazy i indeksów po kolejkę żądań. Czego Piotrek oczekuje od juniora, a czego od seniora?",
+      "13:26 - [SOLID bez recytowania] Jak przejść od definicji segregacji interfejsów do granic usług.",
+      "19:11 - [Stres na rozmowie] Dlaczego trzeba dać kandydatowi przestrzeń, żeby pokazał, jak myśli.",
+      "20:53 - [Zadanie domowe w czasach AI] Co zostaje z zadania, jeśli oceniamy głównie gotowy kod?",
+      "25:08 - [Koszt dla kandydata] Testy, jasne wymagania i ryzyko, że dobry kandydat zrezygnuje.",
+      "28:49 - [Culture fit i fałszywe odrzucenia] Co łatwo przeoczyć, oceniając współpracę według schematu.",
+      "32:18 - [Zanim dojdzie do technicznej] Selekcja CV, rozmowa wstępna, angielski i polecenia.",
+      "37:24 - [Co się zmieni w rekrutacji?] Prowadzący różnią się w ocenie tempa zmian."
+    ],
+    "tags": [
+      "betterdevclub",
+      "rekrutacja-it",
+      "rozmowa-techniczna",
+      "ai",
+      "backend",
+      "debugging",
+      "SOLID",
+      "culture-fit"
+    ],
+    "platforms": {
+      "youtube": "",
+      "spotify": "",
+      "apple": ""
+    },
+    "resources": [
+      {
+        "type": "link",
+        "url": "https://betterdevclub.pl/episodes/episode-47",
+        "label": "Better Dev Club #47",
+        "description": "Punkt wyjścia: czego się uczyć, gdy AI pisze kod?"
+      },
+      {
+        "type": "link",
+        "url": "https://betterdevclub.pl/episodes/episode-48",
+        "label": "Better Dev Club #48",
+        "description": "Poprzedni odcinek o architekturze i decyzjach poza samą implementacją."
+      },
+      {
+        "type": "link",
+        "url": "https://learn.microsoft.com/en-us/archive/msdn-magazine/2014/may/csharp-best-practices-dangers-of-violating-solid-principles-in-csharp",
+        "label": "SOLID w C# — Microsoft Learn",
+        "description": "Przykłady zasad SOLID, w tym segregacji interfejsów."
+      },
+      {
+        "type": "link",
+        "url": "https://learn.microsoft.com/en-us/dotnet/fundamentals/networking/http/httpclient-guidelines",
+        "label": "Wytyczne dotyczące HttpClient w .NET",
+        "description": "Materiał uzupełniający do przykładu z pytaniem o inicjalizację klienta HTTP."
+      },
+      {
+        "type": "link",
+        "url": "https://openlibrary.org/works/OL2589587W.json",
+        "label": "Algorithms + Data Structures = Programs — Niklaus Wirth",
+        "description": "Rekord bibliograficzny Open Library dla książki polecanej w rozmowie."
+      }
+    ],
+    "youtubeId": ""
+  },
+  {
     "id": 48,
     "num": "48",
     "title": "Better Dev Club #48 - Czy AI zastąpi architekta? Od Kubernetesa po AGENTS.md",
