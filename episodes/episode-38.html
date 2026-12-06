@@ -986,7 +986,7 @@ W drugiej części panowie schodzą na ziemię i do realnego IT: jak dziś wygl�
             const [loading, setLoading] = useState(true);
 
             useEffect(() => {
-                const version = "fc65124ed1";
+                const version = "33be3edfbc";
                 Promise.all([
                     fetch(`/episodes.json?v=${version}`).then(res => res.json()),
                     fetch(`/speakers.json?v=${version}`).then(res => res.json())
