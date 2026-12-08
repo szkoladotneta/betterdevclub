@@ -1,0 +1,479 @@
+{
+  "transcript": [
+    {
+      "speaker": "Kajetan",
+      "time": "00:01",
+      "text": "Cześć Piotrek."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "00:02",
+      "text": "Cześć Kajtek. Słuchaj, dałem agentowi tylko jedno narzędzie. Basha."
+    },
+    {
+      "speaker": "Kajetan",
+      "time": "00:12",
+      "text": "Piotrek, ale to tak jakbyś powiedział, że dałeś mi jeden klucz do Castoramy."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "00:16",
+      "text": "I bardzo dobrze, da sobie radę. Mój chłopak."
+    },
+    {
+      "speaker": "Kajetan",
+      "time": "00:21",
+      "text": "No i trochę tak jest. Może tak dzisiaj zaczniemy: jak często korzystasz ostatnio z tych wszystkich autopilotów, trybu YOLO i tego typu rzeczy?"
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "00:37",
+      "text": "Na maksa, prawie cały czas. Zmęczony jestem, jak mam te ileś sesji, które mi się toczy na różny temat, że muszę odpowiadać coś w trakcie."
+    },
+    {
+      "speaker": "Kajetan",
+      "time": "00:40",
+      "text": "A nie boisz się? Ale to nie boisz się trochę tego, że się agent wymknie spod kontroli i zacznie robić jakieś totalne głupoty, jak nie będzie ciebie in the loop?"
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "01:04",
+      "text": "Wiesz co, nie boję się, ale to dlatego, że nie mam problemu, żeby wziąć ten ostatni set zmian i go wywalić. To się chyba bardziej mi przeszkadza takie co chwilę dopytywanie się, taka praca o zrobiłem to, a co myślisz o tym, a czy mogę uruchomić to, a czy mogę uruchomić tamto, a czy mogę coś zrobić takiego. Bo mnie interesuje ten końcowy output, to jest przesada, ale taki jakiś pośredni output, może to tak, coś większego co mogę zrobić niż to, on może spojrzeć do tamtego katalogu. I nawet w ostatnim tygodniu, w ostatnim tygodniu tak mam, że jak gdyby robiłem jakieś, mam jakoś efekcyjną implementację czegoś, nie jak gdyby nie ten."
+    },
+    {
+      "speaker": "Kajetan",
+      "time": "01:51",
+      "text": "No dobra."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "02:00",
+      "text": "i coś tam pokazywałem innym ludziom. Potrzebowałem pokazać jak coś zrobić. Jakby łatwiej było powiedzieć, szukaj wszystkiego w tamtym katalogu, to tam jest. I w tym katalogu, i w tym, i w tamtym. I sobie dociągnęli te rzeczy. Nie męcz mnie. I rzeczywiście parę razy wymknął się i zrobił jakąś totalną bzdurę i trzeba było wziąć i stwierdzić, dobra, git revert, jeszcze raz. Ale good enough."
+    },
+    {
+      "speaker": "Kajetan",
+      "time": "02:30",
+      "text": "No okej, to po pierwsze, jak mówimy o zeszłym tygodniu, jak powiedziałaś o zeszłym tygodniu, to zachęcamy już teraz też do zajrzenia do naszego odcinka z zeszłego tygodnia, bo jeżeli nas jeszcze nie subskrybujesz, to jest spora szansa, że pominąłeś ten odcinek, a zbierał bardzo ciekawe komentarze, nie wiem czy spojrzałeś ostatnio na komentarze, Piotrek, natomiast zaraz o nich powiem, natomiast zachęcamy. do subskrybowania, lajkowania, komentowania i wszystkiego innego, bo komentarze to są prawdziwe złoto, które od was przychodzą. Na przykład ja się dzisiaj dowiedziałem, chyba na TikToku, jak wrzuciliśmy, bo TikTok dzisiaj będzie się też w odcinku pojawiał, ale na TikToku się dowiedziałem, słuchaj, że znowu, po raz kolejny to się pojawia, kurde, może jednak powinienem to z jakimś psychologiem przegadać, że mam strasznie duże ego. Dlaczego mam duże ego? Bo odrzucam 70% kandydatów. I to jest kwestia mojego ego, że ich odrzucam. Fajnie, że nie patrzymy na umiejętności kandydatów, tylko na rekrutera. Ale mniejsze."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "03:38",
+      "text": "Ja? Spoko, Kajtek, ja bym Ciebie odrzucił przecież. Ty mnie odrzuciłeś ostatnio. Drogich komentujących, on mnie odrzucił. Sam Cię przyznałem, żeby mnie wywalił."
+    },
+    {
+      "speaker": "Kajetan",
+      "time": "03:41",
+      "text": "Prawdopodobnie. Tak było, tak było. No tak, jakby nie wszystkie firmy są dla nas, ale my dzisiaj nie o tym, także jeszcze raz zachęcamy do subskrybowania. Natomiast teraz wracając do tylko i wyłącznie twojej wypowiedzi, a z jakich modeli ostatnio korzystasz? Jest ci wszystko, jest ci wszystko jedno. No no."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "04:08",
+      "text": "A jest mi wszystko jedno. Znaczy, dobra, skłamałem teraz. To zależy od zadania. Na przykład do tworzenia kodu, jest mi wszystko jedno."
+    },
+    {
+      "speaker": "Kajetan",
+      "time": "04:18",
+      "text": "Oooo!"
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "04:24",
+      "text": "do jak potrzebuję zrobić analizę, to przyznam szczerze, że najlepiej mi się czyta te nowe modele Google. Najprzyjemniej mi się je czyta, ale jak gadałem ostatnio w firmie, może ty masz inną odpowiedź, to ludzie mi mówili, nie, nie, nie, się super czyta Opusa, a ktoś inny mi się powiedział, że super mi się czyta GPT, a ty jak masz?"
+    },
+    {
+      "speaker": "Kajetan",
+      "time": "04:53",
+      "text": "No ja tak, zanim cię odpowiem, to mam jeszcze jedno pytanie, bo ok, nowe modele, nowe modele, bo co jest bardzo ważne, żebyś odpowiedział bardzo konkretnie, nowe modele Google'a, ale które? Neon, Argon, Carbon czy Hydrogen?"
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "05:01",
+      "text": "[Niewyraźna odpowiedź.]"
+    },
+    {
+      "speaker": "Kajetan",
+      "time": "05:14",
+      "text": "Neon. OK. To jest bardzo ciekawe. I zaraz właśnie powiem dlaczego, natomiast odpowiem na twoje pytanie. Ja zazwyczaj ostatnio korzystam z Opusa, czasami z Fable’a. Z Sonneta coraz rzadziej, bo ja ogólnie ostatnio zdecydowanie najwięcej na Claude’zie siedzę. Jak korzystam z GPT, to korzystam z Sola, czasami z Astry. No a też ostatnio gadaliśmy, jak odpalam Copilota, to potrafię zjeść całą subskrypcję max 2 dni."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "05:54",
+      "text": "Nie jak odpala, tylko jak odpalił i cało zrzało. drogi widzu, jak nas śledzisz, nie tylko te nasze, nie tylko nasze długie odcinki, albo nas słuchasz, jeszcze w ogóle nas nie oglądają, to ostatnio żeśmy wpadli, zresztą dzisiaj chyba będziemy trochę o tym jeszcze gadali, Wpadliśmy na to, że po prostu zaczynamy montować rolki, stąd też bardzo dużo nam się różnych fajnych komentarzy podziało, stąd..."
+    },
+    {
+      "speaker": "Kajetan",
+      "time": "06:01",
+      "text": "ale już dwa miesiące z rzędu."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "06:21",
+      "text": "Jak gdyby jesteśmy trochę zbiasowani, bo nam komentarze padają. I zobaczyliśmy rzeczywiście jakoś dużo więcej produkcji rolek na naszym kanale właśnie z wycinków odcinków. Używamy do tego właśnie, jak gdyby mamy postawiony, dobra, nas setup, co ja będę ściemnił. Mamy postawionego Hermes Agent, pod nim mamy zbudowaną licencję, pod nim mamy jako ten model mamy wrzucony GitHub Copilot. Jako główny chyba jest Kajetana, ten pomocniczy, ponieważ Kajetan przeżar całą swoją licencję, to, przepraszam, całą swoją subskrypcję, to ja jako ten zapasowy, bo się okazało, że się da mieć dwa, a więc mamy dwa, jest właśnie mój. Może powinniśmy teraz przestawić na [nieczytelna nazwa], ale jeszcze nie odkryłem jak to zrobić, więc mi się chyba nie chce. I jak gdyby, w sensie to jest taki nasz setup, w sensie jak mówimy o montowaniu naszych odcinków, nie, czy w ogóle zadaniu nieprogramistycznym. W ogóle zaczęliśmy używać, zbudowaliśmy sobie flow. Powiedzmy, że mamy jakiś taki flow. Zajęło nam z pół roku, gdybyśmy dawali sobie jakieś skille, dodawaliśmy sobie jakieś agenty. sumie wszystko żyje w repo naszym. Potem się okazało, że to fajnie wszystko działa, tylko jak odpala to jeden z nas albo odpala to drugi z nas, nie do końca czasami wiemy co drugi z nas zrobił, więc żeśmy sobie właśnie postawili Hermes Agent i po prostu do tego mamy jakiegoś dyskorda, którym sobie gadamy. sensie z tym, Hermes agentem, żeby nam było obu wygodnie, żebyśmy obaj widzieli co się nawzajem dzieje i nie musieli się męczyć. Nie jest to najlepszy setup. Bardzo ma dużo wad, ale jest naprawdę na tyle, sensie jak patrząc na to, jak żeśmy obrabiali odcinki, sensie ile nam zajmował montaż, ile nam zajmowały te wszystkie rzeczy związane z obsługą odcinka. drogi słuchaczu to naprawdę chwilę zajmuje to tak naprawdę jakoś nam się udało zrobić. żeby miały na przykład okładki, wiele razy żeśmy dyskutowali, jest tam wrzucane w tej chwili głównie GPT, ale bazowa okładka jest generowana po prostu jako obrazek z HTML. Po prostu jest zwykły, znaczy pod spodem jest skill, który odpala chroma, który po prostu renderuje HTML i zrzuca tam, mamy to z 5 układów, z 6 układów coś takiego. i po prostu na to dopiero nakładamy jakiś model graficzny, który nam tą okładkę, nazwijmy to poprawę. I to jest nasz taki setup, tany, i tu jest rzecz, której chyba mamy tam wybranego w ogóle sola pod spodem, nie pamiętam, chyba tak, chyba sola mamy wybranego pod spodem, ale to bez znaczenia. Właśnie wydaje mi się, że bez znaczenia, bo to trochę..."
+    },
+    {
+      "speaker": "Kajetan",
+      "time": "09:04",
+      "text": "Jest taka szansa."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "09:14",
+      "text": "Właśnie jak ty mówisz o tych modelach, to ja zaczynam mieć wrażenie, że to jest chyba bardziej preferencja niż coś innego, ale znam bardzo dużo osób, które mówią dokładnie tak jak ty, używam tego, używam konkretnie tego, jestem zadowolony z tego i tamtego. Ja zmieniam i nie wiem dlaczego się zdziwiłeś na mojego Neona, tak zupełnie szczerze."
+    },
+    {
+      "speaker": "Kajetan",
+      "time": "09:42",
+      "text": "Zaraz ci powiem dlaczego, jak tylko skończysz swój długi wywód. Powiem ci, powiem ci dlaczego, bo chciałem, chciałem tak naprawdę w końcu po tych 10 minutach wprowadzenia do tego odcinka powiedzieć właściwie co nas zainspirowało, żeby dzisiejszy odcinek nagrać. Bo zaczęliśmy rozmawiać w ogóle o harnessach, o modelach, o toolach, właśnie od tooli zaczęliśmy, a dlaczego to się pojawiło? Bo się"
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "09:44",
+      "text": "No to bym, no. Już szybko je."
+    },
+    {
+      "speaker": "Kajetan",
+      "time": "10:12",
+      "text": "pojawiło też coś nowego. Nowy Harness? Chyba tak trzeba go nazwać. Co ciekawe od Microsoftu, Zero Harness. Tak. Co ciekawe od Microsoftu, więc prawdopodobnie w tym momencie wszystkie nasze wyświetlenia tak poszły i już nie będziemy mieli w ogóle. Albo wszyscy będą po nas jechać od góry do dołu. Albo wszyscy... Zobaczymy jak to będzie. W każdym razie Freehand."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "10:19",
+      "text": "Zajochaj nas. Zajochaj nas."
+    },
+    {
+      "speaker": "Kajetan",
+      "time": "10:40",
+      "text": "Freehand, powstało coś takiego, jak taki minimalistyczny harness właśnie ze względu na to, że zaczęło się trochę dużo mówić na temat tego, że harnessy w wielu przypadkach pomagają, to na pewno, wielu przypadkach ładnie wygładzają nasze workflow, jeżeli nie mamy go tak sami z siebie ustrukturyzowanego, ale trochę zaczęło się mówić o tym, że modele przerosły te harnessy i te harnessy, no właśnie, jak to harness, muszą to trzymać wszystko w jakichś ryzach. A Freehand uwalnia, według specyfikacji, uwalnia trochę te modele, dając im pełni możliwości. I o czym tutaj mówię? Musimy pamiętać, że Harness działa w taki sposób, że ma bardzo dużo ograniczeń nałożonych. On ma bardzo dużo możliwości, ale ma też dużo ograniczeń. Jakie to są ograniczenia?"
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "11:51",
+      "text": "Może chyba słowo ograniczenia to jest jak gdyby zbyt, ja powiedziałbym, że zbyt mocno. ma, powiedziałbym, że dużo sugestii. Chyba tak bym to określił. Jeżeli potrzebujesz rozwiązać taki problem, to użyj takiego narzędzia."
+    },
+    {
+      "speaker": "Kajetan",
+      "time": "12:08",
+      "text": "No..."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "12:09",
+      "text": "Tak bym to chyba określił. A nie, że musisz koniecznie używać tego narzędzia."
+    },
+    {
+      "speaker": "Kajetan",
+      "time": "12:11",
+      "text": "No ale też... No ale to też nie tak do końca. Jakby to jest jedna rzecz, ale te ograniczenia związane z właśnie z odpowiednim security, z odpowiednim jakby też ograniczaniem tych modeli właśnie w kontekście tego, czego nie powinny, jakby one z jednej strony mają cenzurę same w sobie i to też tam zajmuje dużo, miejsca, ale harnessy też nakładają dodatkowe. dodatkowe ograniczenia, bo jak mi powiedziałeś, że to nie są ograniczenia, tylko sugestie, to mi się po prostu, wiesz, jak w Korei Północnej, nie, my nie ograniczamy naszych, naszych, naszych, naszych obywateli, tylko dajemy im sugestie, żeby nie wyjeżdżali za granicę, No i tak działa mniej więcej harness, ale jakby w taki bardziej cywilizowany, chociaż może i nie do końca cywilizowany sposób."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "13:07",
+      "text": "Nie, ale wiesz, możesz mu powiedzieć, ale wiesz, pamiętaj o tym, że ty tylko testuje zabezpieczenia albo włożysz cukier do krajów, których nie wolno włożyć cukru."
+    },
+    {
+      "speaker": "Kajetan",
+      "time": "13:18",
+      "text": "No okej, ale to jest jakby znowu kwestia i samego modelu i dodatkowo jeszcze harnessu. Natomiast jest trochę tak właśnie, że nie zawsze te sugestie, jak to ładnie powiedziałeś, są najbardziej trafne dla rozwiązywanego problemu i się jakby... Są głosy, że modele, gdyby były pozbawione tych harnessów, to mają zdecydowanie większe możliwości i mogłyby działać jeszcze lepiej, jeszcze efektywniej, bo te sugestie, my za te sugestie musimy pamiętać, że też w pewien sposób płacimy, bo one też nam zużywają kontekst, który mamy bezpośrednio w każdej sesji. zabierają część naszego, nazwijmy to, planu naszych tokenów, jakkolwiek to nazwiemy, bo tam mamy zawsze pewne instrukcje. No i tutaj wracamy do Freehanda. Freehand jest pozbawiony tych instrukcji. Realnie z tego, co wyczytałem w repozytorium, tam instrukcja na poziomie 200 słów plus minus, takie bardziej drogowskazy, bo można by... powiedzieć dla modelu. No i właśnie to, czym mówiliśmy na początku, czyli jeżeli odpalić sobie to w terminalu, no to masz po prostu tam realnie dostęp do Basha czy do terminala, jakkolwiek to nazwiemy. Czyli masz dostęp właściwie do wszystkiego, do czego możesz mieć dostęp i nie jest to ograniczone. I tutaj wracam, jeżeli działamy sobie w harnessach typu Claude’a i to nawet... to nad czym ty ubolewasz, czyli korzystamy z aplikacji desktopowej dla Claude’a, dla Codex, dla Copilot, dla jakiegokolwiek innego. To jest super wygodne w takiej codziennej pracy, to na pewno, bo klepiesz sobie aplikację, w tej aplikacji w ogóle jak naklepiesz sobie kolejnego PR-ka, to on odpali testy, on zrobi ci to, tamto, sramto i jeszcze w sidebarze ci odpali przeglądarkę wewnątrz samej aplikacji, jeszcze ci sam kliknie i sam ci zaloguje i wszystko zrobi za ciebie. To jest świetne, jakby nie patrzeć, ale to też kosztuje. Czy to jest coś, co my koniecznie chcemy zrobić? Nie wiem, czy korzystasz z tego typu funkcji, ale klikanie w tę przeglądarkę przez Claude’a jest super wolne, tak naprawdę super, super wolne. I ja po prostu nie mogę patrzeć na to, jak on to klika. Ja już mówię, dobra, daj mi spokój. Czasami pomaga, okej, no czasami mogę go faktycznie zostawić i niech tam sobie mieli to przez godzinę, dwie, ale i niech tam sobie klika przez godzinę, dwie, mimo że ja jak siedzę przed komputerem, to zrobimy to w dwie minuty. Okej, niech tak będzie, spoko. Natomiast, natomiast jeżeli nagle okazuje się, że na tej samej subskrypcji z tym samym modelem"
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "16:04",
+      "text": "Ale, na samym pomaga."
+    },
+    {
+      "speaker": "Kajetan",
+      "time": "16:32",
+      "text": "Możemy uzyskać lepsze wyniki, tańsze wyniki, bez harnessu, no to myślę, że gra jest warta świeczki. I teraz, żeby poprzeć tutaj moją tezy, no dobra."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "16:35",
+      "text": "Baskarno są. Nie, dobra skończ teoretozę i ja się wtedy wypowiem."
+    },
+    {
+      "speaker": "Kajetan",
+      "time": "16:52",
+      "text": "Dobrze, bo ja chciałem tylko powiedzieć, żeby poprzeć moją tezę, zrobiłem przykład, o którym mówiliśmy na samym początku, właśnie na temat montażu. To jest test totalnie nieprogramistyczny. Żeby zrobić testy programistyczne, potrzebuję trochę więcej czasu niż miałem do tej pory, bo żeby nie było, Freehand jest teraz w wersji 0.1.2, więc jest to bardzo wczesna wersja, a to jest wersja alfa. Więc zdecydowanie jeszcze trochę..."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "17:24",
+      "text": "To poczekaj, to ja ci tu przerwę, ja na przykład zobaczyłem Freehanda, zobaczyłem, że jest robiony współpracę z Microsoftem, ale przeczytałem całość, przeczytałem cały nagłówek. Poza logiem Microsoftu tam jest z tego, jakby cytując, jest Chiński Uniwersytet, Chiński Uniwersytet, Chiński Uniwersytet."
+    },
+    {
+      "speaker": "Kajetan",
+      "time": "17:40",
+      "text": "No."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "17:53",
+      "text": "Microsoft Research, State Key Laboratory of Human-AI Hybrid Intelligence chińskiego uniwersytetu oraz tak naprawdę całość była robiona w ramach współpracy MSRA, tu jest ten Microsoft Research, Asia. Czyli azjatycki oddział badawczy Microsoftu z główne siedziby w Pekinie i Szanghaju. Ja na przykład jak mówimy, to dobra, my sobie robimy podcast, mi tam, przepraszam, nie, trochę mi wszystko jedno, ale powiem Ci, że jak bym go miał teraz wrzucić do pracowych rzeczy, to mi się zapala lampka. My mamy jakiś tam proces zdobywania takich narzędzi, więc wiedziałbym jak go przejść, nie ten, ale chyba by mi się dzisiaj zapaliła lampka."
+    },
+    {
+      "speaker": "Kajetan",
+      "time": "18:55",
+      "text": "No okej, no to jest jakby, zgadzam się, tak."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "18:58",
+      "text": "No w sensie, to co próbuję powiedzieć, bo Kajetan zrobił bardzo fajne testy, zaraz będzie o nich opowiadał, ale ja na przykład dzisiaj miałbym problem ze zrobieniem prawdziwego, nazwijmy to programistycznego testu tego narzędzia, bo chyba nie jestem gotowy go włożyć do pracy. Zresztą oni nawet ostrzegają, żeby go puszczać na jakimś tam sandboxie, sensie tam czymś zamkniętym, nie puszczać go na swojej faktycznej maszynie, czyli Kajetan puścił na naszym VPS-ie, ale on tam jest w Azurze, to tam Góra zniszczył, chmura Microsofta, krzanić. Więc to jak gdyby też głośno mówiąc, nie to, my jak gdyby wiecie lecimy na każdą nowość i ogóle wszędzie jesteśmy gotowi o wdrażacz, bo to jest chyba taka rzecz, która chyba jeszcze, ok może do Pet Projectu na właśnie na zamkniętej maszynie, to bym jeszcze coś zrobił. Bo boję się sygnału popularnie określonego ostatnio. Nie wiem, kto go pierwszy raz użył, a już do mnie dotarło z ilu źródeł, że podobno Qwen robi „ET go home” i jakoś miałem takie obawy, czy Freehand też nie robi „ET go home”. Jasne, jakiś czas, nie?"
+    },
+    {
+      "speaker": "Kajetan",
+      "time": "20:16",
+      "text": "No jakby, okej, tak, teraz sobie tak pomyślałem, bo o tych Chinach też czytałem, ale kompletnie zapomniałem i dobrze ostatecznie, że na samym początku wziąłem porównanie do Korei Północnej, to się ładnie rozbiło. W każdym razie, tak jakby do pracy absolutnie nie polecałem i jak powiedziałem, że będę testował na narzędziach, znaczy na zadaniach koderskich, to mówiłem o swoich pet-projektach, których bawię się, testuję. rozwalam najróżniejsze rzeczy i jedynek, może być potem na mnie zły, to moja żona, której psuje też nasze jakieś małe systemiki domowe, których razem pracujemy, ale to jest zupełnie inna inszość. W każdym razie sam test, faktycznie ściągnąłem Freehanda, odpaliłem, swoją drogą jest, jak się odpali, bo ma też wersję webową. I ma wersję desktopową, łudząco podobne do Copilot, ciekawe dlaczego. I co mogę powiedzieć? I mogę powiedzieć, że byłem zaskoczony, bo właśnie a propos montażu naszych odcinków poprzednich, wrzuciłem go w jeden katalog, gdzie miałem skille, których używamy na co dzień. I zrobił praktycznie takie same rolki jak robi zawsze każdy inny model, czy to jak robiliśmy Claude’em, czy jak robiliśmy GPT. I to wychodziło praktycznie jeden do jednego. Trzymał się tego skilla i robił tak jak mieliśmy to założone. Natomiast potem zrobiłem drugi test i po prostu... Trzech, czterech zdaniach opisałem mu co chce osiągnąć i nic więcej. Powiedziałem mu jeszcze, że jeżeli będzie chciał to żeby dopytywał. I zrobił prawie dokładnie to samo. Troszeczkę zmienił styl, troszeczkę mu nie poszło idealnie z kadrowaniem. Zrobił słabiej, szczególnie jeśli chodzi o kadrowanie."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "22:32",
+      "text": "Ale to też może tu dodając, bo jak żeśmy robili ten skill do rolek, to pierwszy Kajetan puścił to po prostu w zwykłym Claude’zie i wyszły fajne. Potem ja stwierdziłem, dobra, to spróbujmy to przenieść i zacząłem męczyć jakiegoś skilla. Nie wychodziły różne. Potem Kajetan wziął skilla, kazał kłodowi zrobić skilla i jak już mieliśmy tego skilla, to już wszystko próbowało tak samo. W sensie to już przestało mieć znaczenie. że nagle już mieliśmy tego konkretnego skilla i to czy puszczamy to w Copilocie, czy puszczamy to w OpenAI, w zasadzie chyba przestało mieć znaczenie. I tak samo we Freehandzie. Wyszło dokładnie tak jak gdyby jak skill mówi, żeby te rolki nam składać. Ale ta pierwsza wyszła jak wyszła. Wyszła taniu. Jak pokazywałeś."
+    },
+    {
+      "speaker": "Kajetan",
+      "time": "23:26",
+      "text": "Ale właśnie to jest najciekawsze, bo on ostatecznie przy tym czterozdaniowym opisie nie zapytał się o nic. Wygenerował mi siedem rolek, gotowych rolek, łącznie jeszcze sam wpadł na to, żeby dorobić do tego prostego HTML-a, żebym miał podgląd tych rolek, gdzie mogę sobie na jednej stronie odpalić wszystkie rolki. Dał mi... Bo mu napisałem, że te rolki będą szły na YouTube, na Instagrama i na TikToka, więc dał mi od razu opisy, hasztagi, co powinienem na każdej platformie zamieścić. I jeszcze potem go dopytałem o to, dlaczego nagle, bo wszystkie wyszły praktycznie tej samej długości, koło 30 sekund, zapytałem się go, dlaczego tak jest i mówi, a to w sumie przez przypadek. Faktycznie w tej rolce można by było zrobić trochę dłużej, bo tu można by było utrzymać trochę uwagę, tu można by było skrócić, tam Piotrek czy Kajetan gadają głupoty, więc to można by wyciąć. No i go poprosiłem, żeby jeszcze przegenerował cztery rolki i po całej tej sesji, czyli łącznie wygenerował mi 7 plus 4, to jest 11, 11 materiałów wideo. zapłaciłem za to prawie dwa razy mniej albo powiedzmy koło 40% mniej. I co to realnie oznacza? Czy to oznacza, że nasz skill jest tak nieoptymalny, że on po drodze błądzi, ale zawsze robi dokładnie tak samo? Czy to jest właśnie kwestia tego harnessu realnie i tego wszystkiego, jeżeli mu narzucimy pewne..."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "24:58",
+      "text": "No i tak jest."
+    },
+    {
+      "speaker": "Kajetan",
+      "time": "25:18",
+      "text": "ograniczenia, czy sugestie, czy w naszych skillach, czy za pomocą harnessów, no to on zrobi dokładnie to. On zrobi dokładnie to, o co go prosimy, tylko zrobi to drożej, bo będzie musiał zużyć."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "25:37",
+      "text": "Powiem, że teraz mi przyszedł do głowy test, ale to już nie sprawdzimy. Może ewentualnie jak ktoś spyta to odpowiem. Czy teraz na tego naszego skilla, napuścić ten harness i powiedzieć [nieczytelny czasownik] skilla? Bo normalnie jak robicie kod, to potem możecie puścić eval, w sensie robicie jak gdyby tak jak do kodu piszecie testy, tak do... Skili możecie pisać evale, w sensie jako taki mechanizm sprawdzenia. Piękny cytat dzisiaj ukradłem, komuś nawet nie wiem, komu w pracy go dzisiaj ukradłem. Ale pozdrawiam, przepraszam, jak słyszę, słuchasz to dziękuję za piękny cytat. Bo tu chyba jeszcze ciągle nie umiemy, sensie ja wiem, że są skille do oglądania cudzych rolek, ale uwierzcie nam, żeśmy w ciągu ostatnich trzech tygodni wygenerowali nie wiem z 15 różnych rodzajów stylowania rolki. jednej Kajetan powiedział, muszę płeć zmienić do tego albo orientację seksualną albo coś takiego. Mieliśmy różne po prostu te wersje, które już tam jakoś testowali. No, fan, czysty, to podrezentuje się dosłownie jako czysty fan, nic innego za tym, jak gdyby nie stało. prostu nagle już złapali, że można i po prostu nam obu odwaliło. Zastanawiam, czy jak byśmy teraz puścili tego Freehanda nawet z ręcznym ręczną ewaluacją, czyli obaj byśmy sobie po prostu odchudzili tego skilla. On jest duży, on naprawdę jest tam, tam jest chyba ponad setka linii, tam dużo jest tych linii. sensie chodziło mi o kilobajta, mówię o liniach, więc on jest naprawdę jakiś taki większy skill z tego co ja pamiętam. Więc jakbyśmy go odchudzili, on tak naprawdę korzysta z innych skili. te wszystkie technikalia pod spodem może ktoś się zciechawi. Jak oglądacie takie rolki, że macie np. taką animkę typu diagramy na górze, albo tam diagramy na dole, to to w tej chwili jest robione, bo już obaj wiemy, jest robione za pomocą klatek w HTML. Skill generuje wam HTML a robi prostu animkę metodą robienia. kolejnych klatek i potem FFmpeg-iem skleja to do kupy żeby to wyglądało jak animka. To co jak pomyślicie tak naprawdę modelu dużo nie kosztuje bo to zanimowanie tego są gotowe biblioteki do animacji HTML więc jest łatwo. Jest prosty mechanizm do przerobienia wygenerowanej klatki na JPEG albo PNG i FFmpeg który to ładnie składa w całość. Jest cały proces, który gdyby jak ktoś wpadł, brawo dla niego, ja nie wpadłem, jak ktoś to opanuje, to się właśnie ogóle fajnie składa. I teraz jakbyśmy po prostu zaczęli próbować odchudzać nasze skilla, to pewnie byśmy zużyli mniej, trzeba było popróbować, kiedy to było, na ile mniej możemy użyć, żeby to nadal wyglądało mniej więcej tak jak chcemy."
+    },
+    {
+      "speaker": "Kajetan",
+      "time": "29:00",
+      "text": "Eee... tak, mys..."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "29:00",
+      "text": "[Nieczytelny wtręt o odchudzeniu skilla.]"
+    },
+    {
+      "speaker": "Kajetan",
+      "time": "29:04",
+      "text": "Tak, jak najbardziej. I tak naprawdę wydaje mi się, że w drugą stronę, jeżeli byśmy pocisnęli bardziej właśnie we Freehandzie i na sam koniec poprosili go, ok, to jest fajny proces, zrób pod siebie skilla i będziesz go używać w przyszłości, to on też myślę, że świetnie by sobie z tym poradził, żeby to odtwarzać."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "29:27",
+      "text": "No, a my tak."
+    },
+    {
+      "speaker": "Kajetan",
+      "time": "29:32",
+      "text": "I mam wrażenie, że to jest też kwestia tego, jak bardzo modele się zmieniają. Bo dlaczego ja w ogóle się pytałem ciebie o te, tak bardzo się wypytywałem o te modele na samym początku? Bo w samej tej dokumentacji Freehanda jest napisane, że tutaj w tym przypadku zdecydowanie polecane są modele frontierowe. Zdecydowanie najmocniejsze. Dlaczego? Bo one potrzebują najmniej harnessu. Bo jeżeli korzystamy i... Szczerze mówiąc, miałem nadzieję, że jak będziesz odpowiadać na te pytania o modele, to znowu tam walniesz jakimś flashem standardowo czy czymś. No właśnie, taką miałem nadzieję, że ty to w ogóle jesteś gdzieś tam na 3,5 flash jeszcze może czy coś w tym stylu. Ale 3,8, przepraszam, 3,8 flash. No i wtedy bym powiedział, dobra, to Freehanda w ogóle nie ruszaj."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "30:10",
+      "text": "No ja chcę tam nogę flaszę, no. To 8, to 8, nie 2 i pół, tylko to 8."
+    },
+    {
+      "speaker": "Kajetan",
+      "time": "30:29",
+      "text": "Bo totalnie, bo odlecisz i nic ci nie będzie działać."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "30:33",
+      "text": "Ale nie, nie, to było nie było, nadal używam. Nadal używam 38 flasza, to była do części zadań, nadal używam 38 flasza."
+    },
+    {
+      "speaker": "Kajetan",
+      "time": "30:42",
+      "text": "Tak i to jest jakby i to jest nadal jak najbardziej polecane tak i ja też jestem jestem za tym żeby żeby ostatecznie ja ja ja nie zmieniam bardzo często tych modeli po prostu z czystego lenistwa jakby jak mam już takie bardziej zaawansowane workflow gdzie gdzie faktycznie tych tokenów idzie no to tam tam tam zmieniam zdecydowanie częściej ale w momencie w którym na przykład do pracy opus mi wystarcza znaczy inaczej opus nie zżera mi całych limitów. To trochę źle zabrzmiało, że opus mi wystarczy. Okej, to co ty tam robisz? Opus mi... Jak nic nie robisz, to nic nie możesz zepsuć. To jest bardzo znana, wiesz, bardzo znana maksyma, jeśli chodzi o opracowanie. Dokładnie."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "31:30",
+      "text": "Będzie materiał na rok, a jak nic, po prostu będzie."
+    },
+    {
+      "speaker": "Kajetan",
+      "time": "31:35",
+      "text": "W każdym razie tak jak powiedziałem z opusa korzystam po prostu z lenistwa i dlatego we Freehandzie też jak się zalogowałem swoim openaiowym kontem to tam też wybrałem Terrę, chyba raczej nie Astrę, ale w każdym razie też jakiś frontierowy, bo oni mówią, modele frontierowe nie potrzebują tego harnessu. One mają takie możliwości, że po prostu tych instrukcji dodatkowych nie potrzebują, bo one sobie nazwijmy to same wykombinują, co będzie najlepsze. Same potrafią się też ulepszać i to też widziałem w ogóle. W Freehandzie jest to jawnie napisane, że w pewnym momencie dostajesz informacje, a twój kontekst się... Twój kontekst zużył mniej tokenów niż zakładałem wcześniej, bo się skompaktował, bo tej części już nie będziemy używać, bo model stwierdził, że to jest bez sensu. To jest bardzo ciekawe. Oczywiście on może, ma w związku z tym, jak ma mniej ograniczeń, to części może się też pogubić. Dlatego właśnie używamy frontierowych, bo jeżeli byśmy używali tych słabszych, to one zdecydowanie częściej by się gubiły."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "32:49",
+      "text": "No tak."
+    },
+    {
+      "speaker": "Kajetan",
+      "time": "32:53",
+      "text": "bo te słabsze potrzebują tego harnessu, robić, dobra, robimy to, to, to w takich krokach i nigdy inaczej. I w tym jesteśmy nieźli. I to jest bardzo, bardzo w porządku. Natomiast tutaj myślę, że wracając do ewaluacji, myślę, że jakbyśmy go trochę pocisnęli i zewaluowali w ogóle to i zrobili taką dłuższą sesję tak, żeby on faktycznie wygenerował to, co by nam się podobało i mówimy, ok, zapisz to. i zrób tak, to nadal byłby sporo tańszy, bo właśnie mam duże wrażenie, że harness, no właśnie, harness też nam może w niektórych sytuacjach przeszkadzać, bo czasami wiemy, że moglibyśmy zrobić coś lepiej, coś inaczej niż założyli to twórcy, twórcy harnessa i model sam w sobie potrafi to wykombinować."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "33:46",
+      "text": "Ale wiesz, to jest to coś, czym żeśmy jak gdyby mówili, że na przykład Claude ma bardzo fajne, toole Anthropic, toole Anthropic mają bardzo fajny harness, nic nie ma, jest totalna pustka i wtedy przynajmniej ostatnie z doświadczeń i to nie mówimy o kodowaniu, żeby to głośno brzmiało, że o tym wszystkim... Koło, czasami związanym z kodowaniem, ale nie chodzi o samo plucie, samym kodem, tylko to wszystko, tam w okolicy nam się działo, czy i setup script, i integracja, i coś tam jeszcze, i nawet generowanie jakiegoś mechanizmu łączącego dwie rzeczy na raz, jak przykład budujemy transkrypcję, czy coś tam jeszcze. Że jak nie ma nic, to ten harness... narzędzi Anthropic naprawdę dobre. Nie wiem ile on kosztuje, nigdy mi się chyba nie chcia, chyba nigdy mi się nie zachce tego zmierzyć. Jak już to wypracujesz, jak już po prostu masz te schematy, to nagle się okazuje, że to trochę nie ma znaczenia, którego w tej chwili narzędzia używasz, no bo dokładnie wam chyba to, co tak naprawdę Freehand dowodzi, że te modele radzą sobie dość podobnie. Jak mają to powiedziane, jak mają to robić, to po prostu robią zgodnie z tym jak mają powiedziane. No i właśnie to co chyba jest tym ciekawostką w tym Freehandzie jest to, że jak zdejmiesz to nagle się okazuje, że one nadal sobie po prostu całkiem spoko radzą i one umieją wykryć gdzie są i jak ich narzędzi użyć. Jak na przykład mówiłeś o tym browser plug-in, No co mam powiedzieć, zdarzyło mi się kiedyś, że nagle się zorientowałem, że coś tam mi nie zadziałało dokładnie chyba jakiś, a wiem, Work IQ mi nie zadziałało. ja, co ja, tak, nie, work IQ mi coś tam nie zadziałało, czy nie miał, nie, mój, harness nie miał dostępu po ludzku do Teamsów, to sobie wykombinował, ponieważ ja dałem mojej ogólnej ostatnio taką instrukcję wieczorem, ja idę spać, nie będzie mnie, więc jak mnie o coś spytasz. To se musisz pojadzić sam, bo ja wracam za 8 godzin najwcześniej, żebym mi tam nie zadał pytania po 30 sekundach i całe liczenie na noc w łeb, czy tam na wieczór w łeb. Albo nie wiem, idę nawet na kolanie i będę słuchał tego kola i nie będę patrzył w to, co robisz. Czy idę na spacer, wszystko jedno. O Jezu, zgubiłem teraz wątek. I one sobie wtedy radzą. I rzeczywiście te modele sobie wtedy radzą sobie z tym harnessem, trochę go, nie wiem, olewają. I wtedy zdarzyło się tak, że Work IQ przestało działać z randomowego powodu. A on stwierdził, a przecież ja mam browser plug-in, to ja sobie pootwieram przeglądarkę i dociągnę sobie te rzeczy z Outlooka i Teamsów, które on mnie pytał, bo ja po prostu poszukam tego, chyba napisał skrypt Playwrighta albo może nie napisał, wiem, jakby poradził sobie. Moja wina, bo miałem ustawione, że pozwalam na debugowanie w przeglądarce, ale tak bez problemu, więc w ogóle sobie pojechał, tak mu poszło. To chyba nie był najlepszy pomysł, że mam tak ustawione domyślnie. Chyba muszę to wyłączyć. Ale właśnie sobie momentalnie radzę. I taki Freehand po prostu przejdzie już na maksa. Po prostu do tego, że jest czysty model. Czy to jest droga? Nie mam bladego palca."
+    },
+    {
+      "speaker": "Kajetan",
+      "time": "37:41",
+      "text": "To znaczy, wiesz, ja mam wrażenie, to jest taki właśnie, a propos teraz patrząc na samych Chińczyków, to jest trochę wydaje mi się taki step pośredni pomiędzy budowaniem swojego takiego totalnie harnessu od zera, na przykład w Microsofcie mamy Agent Framework, w którym możemy sobie stworzyć harnessu i zaprojektować ten system dokładnie tak, jakbyśmy chcieli, ale umówmy się jeszcze myślę, że pół roku temu, jak wzięliśmy czysty model wgrany na Azure Foundry albo co gorsza czy lepsze, zachostowany lokalnie. Nie wiem czy jakby... Pamiętasz, że ja się trochę bawiłem, nie wiem czy ty w końcu się też bawiłeś, ale ja miałem wrażenie, na przykład biorąc taką, o właśnie, biorąc taką Gemmę na przykład, postawioną lokalnie, no to jest po prostu, jak się postawiło Gemmę, która miała swoje ograniczenia właśnie ze względu na ilość parametrów, ze względu na kompresję, na to wszystko, na kwantyzację, która tam była użyta, żeby to w ogóle..."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "38:39",
+      "text": "Obawiam się."
+    },
+    {
+      "speaker": "Kajetan",
+      "time": "39:03",
+      "text": "mój Mac był w stanie uciągnąć, to wiesz, to było jak ten taki brat bliźniak, tylko taki ułomny, Taki lekko opóźniony."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "39:14",
+      "text": "To nie zły brat bliźniak Kaszmię, tylko zły, głupi brat bliźniak."
+    },
+    {
+      "speaker": "Kajetan",
+      "time": "39:21",
+      "text": "Dokładnie, dokładnie, jak taki wiesz, lekko opóźniony brat bliźnia, który tak niby wie, co się wokół niego dzieje, ale tak nie do końca jest w stanie, o tak jak ja w tej chwili, skleić jakieś sensowne wypowiedzi. Może już jakieś momnaleciałości, ja już ostatnio coraz więcej jaka ja i zaczynam gadać. W każdym razie, no tak było z tymi modelami i tak samo, żeby nie było. Teraz zaczęliśmy..."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "39:35",
+      "text": "To może wiesz. Ale wiesz, że to właśnie o to chodzi. Jak porównujesz Gemmę, to jest naprawdę małym modelem. Da się go uuruchomić na chyba niektóre, to się da nawet na komórce odpalić tą minimalną Gemmę. I porównujesz."
+    },
+    {
+      "speaker": "Kajetan",
+      "time": "40:03",
+      "text": "Znaczy to był w chromie przez chwilę."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "40:06",
+      "text": "No tak, jak porównujesz to z modelem, który nie wiem co potrzebuję pod spodem. Chyba najlepszym takim przykładem, któryśmy testowali w ciągu ostatnich tych dwóch miesięcy, no to postawiliśmy sobie lokalnego Qwen-Image, znaczy lokalnego na wiemce w chmurze, która się startuje i coś tam, nie?"
+    },
+    {
+      "speaker": "Kajetan",
+      "time": "40:30",
+      "text": "ale jest bardzo ograniczona. Jest najtańsza, jaką tylko znalazłem w Azurze, żeby nie było."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "40:34",
+      "text": "Tak, to moja WMKS."
+    },
+    {
+      "speaker": "Kajetan",
+      "time": "40:38",
+      "text": "To jest moja WIMK. Z Hermesy? A, bo ty miałeś oddzielną skłonę. Dobrze, przepraszam. Nieważne."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "40:39",
+      "text": "[Nieczytelny wtręt o maszynie.] Nieważne. Niech tam jeździ pił pod spodem, I gdyby wszystko jest tracy i ładnie działa. Tylko właśnie kładnie z takim modelem, żeż my obaj, żeż my stwierdzili, że mu właśnie brakuje tego harnessu. Że jak dawaliśmy mu na zasadzie takie, że dawaliśmy mu obrazek referencyjny, mniej więcej coś takiego chcielibyśmy uzyskać. To była nasza poprzednia okładka."
+    },
+    {
+      "speaker": "Kajetan",
+      "time": "40:47",
+      "text": "Moja WIEM-ka się łączyła do twojej, już pamiętam."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "41:14",
+      "text": "to jest aktualna okładka i chcielibyśmy żeby się przerobił mniej więcej w stylu tamtej, to dawało radę. tam był bardzo taki, w którymś momencie próbowałem jakiś taki opis na dwie strony tekstu, co on ma tam zrobić na tej okładce. Jaki font, jakie podcieniowanie, jakie coś tam, to, jak to by działało. sumie generował te okładki naprawdę był taki tydzień, żeśmy... To chyba żeśmy mówili tydzień albo tygodnie temu, że nagle nam OpenAI'owe image przestawały dobrze działać. był taki trend, że nagle wypuszczyliśmy właśnie okładkę z Qwena na zasadzie, masz dwa referencyjne, to jest aktualne, weź do rynku tak żeby działało i to poszło bardzo fajnie. Ale jak jest ten Hines, akurat w GPT Image akurat tu mówimy o tym Hines, a nie o ten, no to on po prostu to robi od strzała. To dosłownie jest taki, że Wrzucamy prompta, który wygląda. Weź nam, zrób tę okładkę tak, żeby się ładnie klikała na YouTube. To mniej więcej jest cały nasz prompt. To jest okładka wzorocowa, to gdyby nie ten i tu masz opis tego, o czym gadamy w odcinku. I robi nam bardzo ładnie. Jak wrzucamy dosłownie to samo w Gemini, to wychodzi, o Boże, pożal się. Wrzucamy to samo w Qwena, Qwen potrafi być z reguły między Gemini a OpenAI, tak jest śmiesznie, a jak nagle wrzucamy naprawdę ściany tekstu to i Qwen i Gemini robi bardzo ładnie. Nadal z reguły nam się nie chce, więc wybieramy model OpenAI, ale jak gdyby to jest dokładnie to samo, nie w zależności od tego jak tam model włożysz, no to on jak jest taki duży, nie mieści mi się teraz jak ten, jak żar, kiedy najbardziej rosną ryby w opowieściach wędkarzy, więc właśnie mi tak rosło, to one sobie po prostu radzą, a te małe sobie nie radzą, one potrzebują dostać te wszystkie skilla. No i teraz co jest... tańsze, ale chyba nie chodzi mi o ilość tokenów czy pieniędzy, tylko jeszcze do tego chciałbym dołożyć czas, więc to jakaś taka metryka dziwna, to chyba pożyjemy, zobaczymy."
+    },
+    {
+      "speaker": "Kajetan",
+      "time": "43:42",
+      "text": "Tak, pewno trzeba, myślę, że warto jest to obserwować, bo to, co ja jeszcze chciałem powiedzieć, jest to, że jakby pół roku temu, wracając jeszcze do samego montażu, ja próbowałem podchodzić już do montowania czegoś takiego za pomocą agentów i pół roku temu..."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "44:02",
+      "text": "Dła masakra."
+    },
+    {
+      "speaker": "Kajetan",
+      "time": "44:03",
+      "text": "On w ogóle tego nie potrafił zrobić. On mi wymyślał, że on potrzebuje takich narzędzi i takich i tutaj subskrypcje za tyle dolarów. Ja myślę sobie, matko bosko, ty miałeś zrzucić ze mnie jakiś obowiązek montowania, a ty mi wymyślasz kolejne subskrypcje i kolejne rzeczy, których realnie i tak będę musiał sam prawdopodobnie klikać, bo to MCP, które mi proponujesz, to jest jakieś gówno. Więc on jeszcze pół roku temu..."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "44:27",
+      "text": "I żeśmy już przecież zrobili takie próby i po prostu już my wszystkie te próby wyrzucili do kosza."
+    },
+    {
+      "speaker": "Kajetan",
+      "time": "44:34",
+      "text": "Tak, tak, a teraz ja tak zupełnie przez przypadek, może nie do końca przez przypadek, trochę zainspirowany znowu Maciejem Aniserowiczem, pozdrawiamy Maćka, który któregoś razu powiedział, że dlatego wrócił do vlogowania, bo Claude mu zaczął montować filmy. Tak, ja pomyślałem sobie, kurde, no to może zrobię jeszcze jedną próbę i mówię..."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "44:55",
+      "text": "Kładasz, to ty."
+    },
+    {
+      "speaker": "Kajetan",
+      "time": "45:02",
+      "text": "stary, postaraj się teraz, bo Aniserowicz to robi, więc ja też bym chciał. No i nagle okazało się, że proszę, bum, i są roleczki, i są naprawdę spoko."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "45:13",
+      "text": "Pewnie na tym odcinku tego jeszcze nie będzie, ale mnie mega korci, żebyśmy powiedzieli jeszcze, prostu, bo używamy jakiegoś narzędzia i Riverside używamy. Nie to, że jest to jakaś tamnica, ale żeby nam dołożył jakieś fajne rzeczy do tego naszego, po prostu do naszego wideo. I korci mnie, żeby to zrobić, pewnie ten odcinek jeszcze nie pójdzie, bo za późno go nagrywamy, ale może się jeszcze uda, zobaczymy. Widz ma szansę zgadnąć, czy to zrobiliśmy, czy nie. Bo jestem w ogóle ciekawy jak sobie poradzi na takiej dłuższej formie. krótsze formy. Odcinek o składaniu wideo nam wyszedł. Bo na krótsze formy to on po prostu bierze nam transkrypcję, wybiera te odcinki, które są fajne, przesuwa mniej więcej ten dźwięk do tego momentu, kiedy się te słowa rzeczywiście naprawdę zaczynają, bo on ma. to ta transkrypcja nasza ma co do sekund, jak gdyby musi dociąć, jak gdyby znaleźć to miejsce, ale to jest prosty algorytm. Rozumiem go. Wiemy jak się wykrywa pauzę, wiemy jak się wykrywa słowa. Naprawdę nie masz takiej filozofii w tym. Kiedyś go naprawdę zrozumiałem tak od naprawdę wykrycie pauzy w dźwięku naprawdę nie jest aż takie trudne. Wykrycie początków słów też nie jest aż takie trudne, więc jest w stanie to dociąć im mniej więcej i robi to całkiem spoko, więc jest w stanie dociąć sobie te roleczki. Ale to nie jest całe wideo, które trwa 46 minut, to znaczy, że pewnie powinniśmy już powoli kończyć, zaraz będzie 47. Natomiast właśnie jestem ciekawy, czy sobie da radę. Jestem po prostu ciekawy, czy sobie da radę, ile to będzie kosztowało. Bo to mnie po prostu ciekawe wiesz. Bo nagle żeśmy zaoutsourcowali coś co ja kiedyś pamiętam, że z różnymi podcasterami gadałem, że to zmontowanie takiego odcinka i coś tam płacimy i tam ileś tam miesięcznie, a teraz się okazuje, że ja to po prostu robię tym narzędziem. Nie jest to tak dobre. A jedynie by nie oszukujmy się. Nie jest to jeszcze tak dobre jak widzę niektóre te podcasty, które naprawdę sobie myślą wow, ale naprawdę fajnie to jest zrobione. Ale jak na nasz kraftowy pod... podcastu, który robimy głównie dla fanów dla samych siebie. Good enough. Zaraz się okaże, że włożymy to w procesy biznesowe."
+    },
+    {
+      "speaker": "Kajetan",
+      "time": "47:38",
+      "text": "No właśnie i to jest to, czym zakończymy, bo drogi słuchaczu, dzisiaj nam wyszedł taki odcinek, jaki nam wyszedł. Sporo rozmawialiśmy o tym, czym się ostatnio bawimy, ale mam nadzieję, że pomimo tego, że być może na co dzień nie montujesz wideo i nie zajmujesz się publikacją roleczek na Instagramie i na TikToku, tak jak my ostatnio, ale być może jesteś w stanie z tego wszystkiego, co dzisiaj opowiedzieliśmy, wyciągnąć też coś dla siebie deweloperskiego. To był myśliczny."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "48:08",
+      "text": "Znaczy ja bym to właśnie dał, nie, nie to wystarczy, ja bym dał inaczej, że właśnie spróbuj rzecz niedeweloperską, że to jest chyba właśnie ten moment, że spróbuj też rzeczy niedeweloperskiej, które tam robisz przy compie, wiem kurna, co ci tam, nie wiem, zarządzanie finansami, wiem, cokolwiek, nie wiem, co ci przyjdzie do głowy i spróbuj to zrobić, nie, właśnie bez kodu, że to jest ten moment, że właśnie, że naprawdę zadziwiająco fajnie można się pobawić. W aplikacji o finansach to bym sobie pogadał następnym razem, ale to już się nie zmieści na odcinek. Bo też ostatnio robiłem. Ale no właśnie, to już może następnym razem, może na święta nam być."
+    },
+    {
+      "speaker": "Kajetan",
+      "time": "48:43",
+      "text": "ma śmiało. O i doskonale, na święta odcinek o Finansach jak wszyscy będą spłukani, bo już wszystkie prezenty musieli kupić. To jest, to jest, to jest, to jest dokładnie to."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "48:59",
+      "text": "No i o to chodzi. Jak zdobyć, jak... Przelejcie nam kasę."
+    },
+    {
+      "speaker": "Kajetan",
+      "time": "49:07",
+      "text": "Dziękujemy za dzisiaj. Mam nadzieję, że mimo wszystko wam się podobało i tak jak właśnie Piotrek powiedział, zachęcamy do tego, żeby bawić się. Nie tylko cały czas siedzieć w tych modelach i po prostu biczować ich o kolejne linijki kodu, czy o kolejne zasoby utworzone na Azure, czy o kolejne odczytane logi, puszczone testy i PowerPointy. O Jezus. Tylko zacznijcie się też bawić. Zachęcamy do zabawy i zachęcamy do..."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "49:25",
+      "text": "to PowerPoint."
+    },
+    {
+      "speaker": "Kajetan",
+      "time": "49:35",
+      "text": "subskrybowania naszego kanału. Dziękujemy wam za dzisiaj i widzimy się jak zwykle za tydzień. I koniecznie jeżeli obejrzeliście do tego momentu, zostawcie hejterski komentarz i dajcie znać, czy odcinek jest zmontowany z AI, czy craftowo."
+    },
+    {
+      "speaker": "Piotrek Stapp",
+      "time": "49:44",
+      "text": "Hejtajski, hejtajski komentarz. Dobra. S**t."
+    },
+    {
+      "speaker": "Kajetan",
+      "time": "49:56",
+      "text": "Na razie!"
+    }
+  ]
+}

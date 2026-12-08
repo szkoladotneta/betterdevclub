@@ -1,0 +1,955 @@
+{
+  "episode": 50,
+  "source": "Riverside session ASR (composed recording ASR HTTP 404)",
+  "raw_sha256": "8d1b619d2ab8a321b5954745532a5df3c5fbbd47f553ca4d0328f3e2bb831352",
+  "export_revision": 3,
+  "export_duration_seconds": 2999.958333,
+  "timeline_seconds": 2999.958333,
+  "session_to_export_seconds_by_speaker": {
+    "Kajetan": 0.018333,
+    "Piotrek Stapp": 0.0
+  },
+  "shared_cuts": 0,
+  "local_cuts": 0,
+  "verification": "Technical timeline mapping; not verified by listening. ASR correction is conservative, not a verbatim audio transcript.",
+  "turns": 95,
+  "changes": [
+    {
+      "turn": 2,
+      "time": "00:02",
+      "speaker": "Piotrek Stapp",
+      "edits": [
+        {
+          "from": "Basza",
+          "to": "Basha",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "turn": 3,
+      "time": "00:12",
+      "speaker": "Kajetan",
+      "edits": [
+        {
+          "from": "kastoramy",
+          "to": "Castoramy",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "turn": 5,
+      "time": "00:21",
+      "speaker": "Kajetan",
+      "edits": [
+        {
+          "from": "trybu fiolo",
+          "to": "trybu YOLO",
+          "count": 1
+        },
+        {
+          "from": "No i trochę tak jest. Jak często korzystasz, o może tak dzisiaj zaczniemy, jak często korzystasz ostatnio z tych wszystkich autopilotów i trybu YOLO i tego typu rzeczy?",
+          "to": "No i trochę tak jest. Może tak dzisiaj zaczniemy: jak często korzystasz ostatnio z tych wszystkich autopilotów, trybu YOLO i tego typu rzeczy?",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "turn": 6,
+      "time": "00:37",
+      "speaker": "Piotrek Stapp",
+      "edits": [
+        {
+          "from": "No maksa",
+          "to": "Na maksa",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "turn": 8,
+      "time": "01:04",
+      "speaker": "Piotrek Stapp",
+      "edits": [
+        {
+          "from": "ruchomić",
+          "to": "uruchomić",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "turn": 10,
+      "time": "02:00",
+      "speaker": "Piotrek Stapp",
+      "edits": [
+        {
+          "from": "get rewired",
+          "to": "git revert",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "turn": 11,
+      "time": "02:30",
+      "speaker": "Kajetan",
+      "edits": [
+        {
+          "from": "70 %",
+          "to": "70%",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "turn": 17,
+      "time": "04:53",
+      "speaker": "Kajetan",
+      "edits": [
+        {
+          "from": "Hidrogen",
+          "to": "Hydrogen",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "turn": 18,
+      "time": "05:01",
+      "speaker": "Piotrek Stapp",
+      "edits": [
+        {
+          "from": "Jestem. Noun.",
+          "to": "[Niewyraźna odpowiedź.]",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "turn": 19,
+      "time": "05:14",
+      "speaker": "Kajetan",
+      "edits": [
+        {
+          "from": "Fable'a",
+          "to": "Fable’a",
+          "count": 1
+        },
+        {
+          "from": "Sonnet'a",
+          "to": "Sonneta",
+          "count": 1
+        },
+        {
+          "from": "kopaj lota",
+          "to": "Copilota",
+          "count": 1
+        },
+        {
+          "from": "kludzie",
+          "to": "Claude’zie",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "turn": 20,
+      "time": "05:54",
+      "speaker": "Piotrek Stapp",
+      "edits": [
+        {
+          "from": "Drogi widzół",
+          "to": "drogi widzu",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "turn": 22,
+      "time": "06:21",
+      "speaker": "Piotrek Stapp",
+      "edits": [
+        {
+          "from": "zbajasowani",
+          "to": "zbiasowani",
+          "count": 1
+        },
+        {
+          "from": "Hermes Agenta",
+          "to": "Hermes Agent",
+          "count": 1
+        },
+        {
+          "from": "HMS. agenta",
+          "to": "Hermes Agent",
+          "count": 1
+        },
+        {
+          "from": "Karetana",
+          "to": "Kajetana",
+          "count": 1
+        },
+        {
+          "from": "Karetan",
+          "to": "Kajetan",
+          "count": 1
+        },
+        {
+          "from": "Rolex",
+          "to": "rolek",
+          "count": 1
+        },
+        {
+          "from": "produkowaczy rolek",
+          "to": "produkcji rolek",
+          "count": 1
+        },
+        {
+          "from": "Zająło nam, bo zajął nam spół roku",
+          "to": "Zajęło nam z pół roku",
+          "count": 1
+        },
+        {
+          "from": "ja od robink",
+          "to": "[nieczytelna nazwa]",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "turn": 24,
+      "time": "09:14",
+      "speaker": "Piotrek Stapp",
+      "edits": [
+        {
+          "from": "naona",
+          "to": "Neona",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "turn": 25,
+      "time": "09:42",
+      "speaker": "Kajetan",
+      "edits": [
+        {
+          "from": "harnesach",
+          "to": "harnessach",
+          "count": 1
+        },
+        {
+          "from": "tulach",
+          "to": "toolach",
+          "count": 1
+        },
+        {
+          "from": "tuli",
+          "to": "tooli",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "turn": 27,
+      "time": "10:12",
+      "speaker": "Kajetan",
+      "edits": [
+        {
+          "from": "freehand",
+          "to": "Freehand",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "turn": 29,
+      "time": "10:40",
+      "speaker": "Kajetan",
+      "edits": [
+        {
+          "from": "harnesy",
+          "to": "harnessy",
+          "count": 2
+        },
+        {
+          "from": "harnes",
+          "to": "harness",
+          "count": 1
+        },
+        {
+          "from": "Freed hand",
+          "to": "Freehand",
+          "count": 1
+        },
+        {
+          "from": "freehand",
+          "to": "Freehand",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "turn": 33,
+      "time": "12:11",
+      "speaker": "Kajetan",
+      "edits": [
+        {
+          "from": "harnesy",
+          "to": "harnessy",
+          "count": 1
+        },
+        {
+          "from": "Harnes",
+          "to": "harness",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "turn": 35,
+      "time": "13:18",
+      "speaker": "Kajetan",
+      "edits": [
+        {
+          "from": "basher",
+          "to": "Basha",
+          "count": 1
+        },
+        {
+          "from": "clod",
+          "to": "Claude’a",
+          "count": 1
+        },
+        {
+          "from": "Cloda",
+          "to": "Claude’a",
+          "count": 2
+        },
+        {
+          "from": "harnesu",
+          "to": "harnessu",
+          "count": 1
+        },
+        {
+          "from": "hardesów",
+          "to": "harnessów",
+          "count": 1
+        },
+        {
+          "from": "harnesach",
+          "to": "harnessach",
+          "count": 1
+        },
+        {
+          "from": "freehanda",
+          "to": "Freehanda",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "turn": 37,
+      "time": "16:32",
+      "speaker": "Kajetan",
+      "edits": [
+        {
+          "from": "harnesu",
+          "to": "harnessu",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "turn": 39,
+      "time": "16:52",
+      "speaker": "Kajetan",
+      "edits": [
+        {
+          "from": "freehand",
+          "to": "Freehand",
+          "count": 1
+        },
+        {
+          "from": "którego właśnie piliśmy",
+          "to": "o którym mówiliśmy",
+          "count": 1
+        },
+        {
+          "from": "montażu. jest test totalnie nieprogramistyczny. testy programistyczne, żeby zrobić testy programistyczne, po prostu potrzebuje",
+          "to": "montażu. To jest test totalnie nieprogramistyczny. Żeby zrobić testy programistyczne, potrzebuję",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "turn": 40,
+      "time": "17:24",
+      "speaker": "Piotrek Stapp",
+      "edits": [
+        {
+          "from": "freehenda",
+          "to": "Freehanda",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "turn": 42,
+      "time": "17:53",
+      "speaker": "Piotrek Stapp",
+      "edits": [
+        {
+          "from": "state key laboratory of human hybrid augmented intelligence",
+          "to": "State Key Laboratory of Human-AI Hybrid Intelligence",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "turn": 44,
+      "time": "18:58",
+      "speaker": "Piotrek Stapp",
+      "edits": [
+        {
+          "from": "Karetan",
+          "to": "Kajetan",
+          "count": 1
+        },
+        {
+          "from": "freehand",
+          "to": "Freehand",
+          "count": 1
+        },
+        {
+          "from": "WPSie",
+          "to": "VPS-ie",
+          "count": 1
+        },
+        {
+          "from": "QN robi iti go home",
+          "to": "Qwen robi „ET go home”",
+          "count": 1
+        },
+        {
+          "from": "robi iti go home",
+          "to": "robi „ET go home”",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "turn": 45,
+      "time": "20:16",
+      "speaker": "Kajetan",
+      "edits": [
+        {
+          "from": "clodem",
+          "to": "Claude’em",
+          "count": 1
+        },
+        {
+          "from": "freehenda",
+          "to": "Freehanda",
+          "count": 1
+        },
+        {
+          "from": "kadroweniem",
+          "to": "kadrowaniem",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "turn": 46,
+      "time": "22:32",
+      "speaker": "Piotrek Stapp",
+      "edits": [
+        {
+          "from": "copilotcie",
+          "to": "Copilocie",
+          "count": 1
+        },
+        {
+          "from": "kłodzie",
+          "to": "Claude’zie",
+          "count": 1
+        },
+        {
+          "from": "karetan",
+          "to": "Kajetan",
+          "count": 2
+        },
+        {
+          "from": "freehandzie",
+          "to": "Freehandzie",
+          "count": 1
+        },
+        {
+          "from": "open air",
+          "to": "OpenAI",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "turn": 47,
+      "time": "23:26",
+      "speaker": "Kajetan",
+      "edits": [
+        {
+          "from": "harnesa",
+          "to": "harnessu",
+          "count": 1
+        },
+        {
+          "from": "0 %",
+          "to": "0%",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "turn": 49,
+      "time": "25:18",
+      "speaker": "Kajetan",
+      "edits": [
+        {
+          "from": "harnesów",
+          "to": "harnessów",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "turn": 50,
+      "time": "25:37",
+      "speaker": "Piotrek Stapp",
+      "edits": [
+        {
+          "from": "karetan",
+          "to": "Kajetan",
+          "count": 1
+        },
+        {
+          "from": "freehanda",
+          "to": "Freehanda",
+          "count": 1
+        },
+        {
+          "from": "puścić ewa",
+          "to": "puścić eval",
+          "count": 1
+        },
+        {
+          "from": "Ewale",
+          "to": "evale",
+          "count": 1
+        },
+        {
+          "from": "human evalem",
+          "to": "ręczną ewaluacją",
+          "count": 1
+        },
+        {
+          "from": "ffmpegiem",
+          "to": "FFmpeg-iem",
+          "count": 1
+        },
+        {
+          "from": "ffmpeg",
+          "to": "FFmpeg",
+          "count": 1
+        },
+        {
+          "from": "jpeg a png",
+          "to": "JPEG albo PNG",
+          "count": 1
+        },
+        {
+          "from": "frame'ów",
+          "to": "klatek",
+          "count": 1
+        },
+        {
+          "from": "otwórz skilla",
+          "to": "[nieczytelny czasownik] skilla",
+          "count": 1
+        },
+        {
+          "from": "wskile do oglądania cudzych eolek",
+          "to": "skille do oglądania cudzych rolek",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "turn": 52,
+      "time": "29:00",
+      "speaker": "Piotrek Stapp",
+      "edits": [
+        {
+          "from": "I dlatego zliwa, że dużo moglibyśmy otworzyć.",
+          "to": "[Nieczytelny wtręt o odchudzeniu skilla.]",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "turn": 53,
+      "time": "29:04",
+      "speaker": "Kajetan",
+      "edits": [
+        {
+          "from": "freehandzie",
+          "to": "Freehandzie",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "turn": 55,
+      "time": "29:32",
+      "speaker": "Kajetan",
+      "edits": [
+        {
+          "from": "harnesa",
+          "to": "harnessu",
+          "count": 1
+        },
+        {
+          "from": "freehanda",
+          "to": "Freehanda",
+          "count": 1
+        },
+        {
+          "from": "freehenda",
+          "to": "Freehanda",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "turn": 61,
+      "time": "31:35",
+      "speaker": "Kajetan",
+      "edits": [
+        {
+          "from": "harnesa",
+          "to": "harnessu",
+          "count": 1
+        },
+        {
+          "from": "freehandzie",
+          "to": "Freehandzie",
+          "count": 1
+        },
+        {
+          "from": "freehand'zie",
+          "to": "Freehandzie",
+          "count": 1
+        },
+        {
+          "from": "open AI'owym",
+          "to": "openaiowym",
+          "count": 1
+        },
+        {
+          "from": "frontier'owe",
+          "to": "frontierowe",
+          "count": 1
+        },
+        {
+          "from": "wybrałem terę chyba raczej nie astrę",
+          "to": "wybrałem Terrę, chyba raczej nie Astrę",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "turn": 63,
+      "time": "32:53",
+      "speaker": "Kajetan",
+      "edits": [
+        {
+          "from": "harnesa",
+          "to": "harnessu",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "turn": 64,
+      "time": "33:46",
+      "speaker": "Piotrek Stapp",
+      "edits": [
+        {
+          "from": "Klot",
+          "to": "Claude",
+          "count": 1
+        },
+        {
+          "from": "heines",
+          "to": "harness",
+          "count": 1
+        },
+        {
+          "from": "hinesem",
+          "to": "harnessem",
+          "count": 1
+        },
+        {
+          "from": "tole antropika",
+          "to": "toole Anthropic",
+          "count": 2
+        },
+        {
+          "from": "narzędzi AntropiCast",
+          "to": "narzędzi Anthropic",
+          "count": 1
+        },
+        {
+          "from": "freehand",
+          "to": "Freehand",
+          "count": 2
+        },
+        {
+          "from": "freehandzie",
+          "to": "Freehandzie",
+          "count": 1
+        },
+        {
+          "from": "work IQ",
+          "to": "Work IQ",
+          "count": 1
+        },
+        {
+          "from": "Worker Queue",
+          "to": "Work IQ",
+          "count": 1
+        },
+        {
+          "from": "napisał sklep. Playwrighta",
+          "to": "napisał skrypt Playwrighta",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "turn": 65,
+      "time": "37:41",
+      "speaker": "Kajetan",
+      "edits": [
+        {
+          "from": "harnesa",
+          "to": "harnessu",
+          "count": 2
+        },
+        {
+          "from": "Microsoft'cie",
+          "to": "Microsofcie",
+          "count": 1
+        },
+        {
+          "from": "gemmę",
+          "to": "Gemmę",
+          "count": 2
+        },
+        {
+          "from": "kwantyfikację",
+          "to": "kwantyzację",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "turn": 67,
+      "time": "39:03",
+      "speaker": "Kajetan",
+      "edits": [
+        {
+          "from": "mój mag",
+          "to": "mój Mac",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "turn": 70,
+      "time": "39:35",
+      "speaker": "Piotrek Stapp",
+      "edits": [
+        {
+          "from": "ruchomić",
+          "to": "uruchomić",
+          "count": 1
+        },
+        {
+          "from": "gemę",
+          "to": "Gemmę",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "turn": 72,
+      "time": "40:06",
+      "speaker": "Piotrek Stapp",
+      "edits": [
+        {
+          "from": "QN Image",
+          "to": "Qwen-Image",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "turn": 76,
+      "time": "40:39",
+      "speaker": "Piotrek Stapp",
+      "edits": [
+        {
+          "from": "Nie, składam jest moro.",
+          "to": "[Nieczytelny wtręt o maszynie.]",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "turn": 78,
+      "time": "41:14",
+      "speaker": "Piotrek Stapp",
+      "edits": [
+        {
+          "from": "open air",
+          "to": "OpenAI",
+          "count": 1
+        },
+        {
+          "from": "open airowy",
+          "to": "model OpenAI",
+          "count": 1
+        },
+        {
+          "from": "Squana",
+          "to": "z Qwena",
+          "count": 1
+        },
+        {
+          "from": "quena",
+          "to": "Qwena",
+          "count": 1
+        },
+        {
+          "from": "Quant",
+          "to": "Qwen",
+          "count": 2
+        },
+        {
+          "from": "GPT image",
+          "to": "GPT Image",
+          "count": 1
+        },
+        {
+          "from": "Gemini'a",
+          "to": "Gemini",
+          "count": 1
+        },
+        {
+          "from": "tokanów",
+          "to": "tokenów",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "turn": 81,
+      "time": "44:03",
+      "speaker": "Kajetan",
+      "edits": [
+        {
+          "from": "NCP",
+          "to": "MCP",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "turn": 83,
+      "time": "44:34",
+      "speaker": "Kajetan",
+      "edits": [
+        {
+          "from": "Klot",
+          "to": "Claude",
+          "count": 1
+        },
+        {
+          "from": "mu zaczął montować firmy",
+          "to": "mu zaczął montować filmy",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "turn": 85,
+      "time": "45:02",
+      "speaker": "Kajetan",
+      "edits": [
+        {
+          "from": "Anisarowicz",
+          "to": "Aniserowicz",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "turn": 86,
+      "time": "45:13",
+      "speaker": "Piotrek Stapp",
+      "edits": [
+        {
+          "from": "Versailles",
+          "to": "Riverside",
+          "count": 1
+        },
+        {
+          "from": "ta inskrypcja",
+          "to": "ta transkrypcja",
+          "count": 1
+        },
+        {
+          "from": "Ty oświatel ma szansę zgadzać czy żeśmy to zrobili czy nie.",
+          "to": "Widz ma szansę zgadnąć, czy to zrobiliśmy, czy nie.",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "turn": 91,
+      "time": "49:07",
+      "speaker": "Kajetan",
+      "edits": [
+        {
+          "from": "power pointy",
+          "to": "PowerPointy",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "turn": 93,
+      "time": "49:35",
+      "speaker": "Kajetan",
+      "edits": [
+        {
+          "from": "zostawcie, jeżeli obejrzeliście do tego momentu, hejterski i czy odcinek jest zmontowany z AI-em czy craftowo.",
+          "to": "jeżeli obejrzeliście do tego momentu, zostawcie hejterski komentarz i dajcie znać, czy odcinek jest zmontowany z AI, czy craftowo.",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}
