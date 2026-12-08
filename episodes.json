@@ -1,5 +1,76 @@
 [
   {
+    "id": 50,
+    "num": "50",
+    "notPublished": true,
+    "title": "Czy agent AI potrzebuje tylu instrukcji? Test na naszych rolkach | Better Dev Club #50",
+    "date": "2026-12-10",
+    "duration": "50:00",
+    "desc": "Kajetan dał Freehandowi najpierw gotowy skill do montażu, a potem tylko kilka zdań opisu. Agent zrobił siedem rolek i dodał stronę z podglądem. Nie wszystko wyszło tak samo: bez skilla gorzej poradził sobie z kadrowaniem. To punkt wyjścia do pytania: które instrukcje pomagają agentowi, a które tylko podnoszą koszt?\n\nPiotrek i Kajetan pokazują, jak składają rolki i okładki Better Dev Club, gdzie przydaje im się rozbudowany harness i dlaczego środowisko testowe to nie to samo co firmowa maszyna. Nie jest to benchmark modeli. To relacja z własnego procesu i pomysł, jak porównać koszt, czas oraz poprawki przy tym samym zadaniu.",
+    "agenda": [
+      "00:00 - [Agent dostał tylko Basha] Autopilot, zgody i cofanie zmian.",
+      "04:08 - [Model do kodu czy do analizy?] Preferencje zależą od zadania.",
+      "06:21 - [Jak montujemy rolki BDC] Hermes Agent, skille i wspólna praca przez Discorda.",
+      "10:12 - [Freehand i minimum instrukcji] Co robi harness i czego Freehand sam nie zabezpiecza.",
+      "17:24 - [Eksperyment a narzędzie do pracy] Dlaczego test we własnym projekcie to nie zgoda na wdrożenie w firmie.",
+      "20:16 - [Freehand na rolkach BDC] Ten sam skill, a potem tylko krótki opis zadania.",
+      "23:26 - [Siedem rolek i dodatkowy podgląd] Co wyszło w próbie i czego nie mówi porównanie kosztu.",
+      "25:37 - [Jak odchudzić skill?] Pomysł na ocenę rezultatów i montaż animacji przez HTML oraz FFmpeg.",
+      "29:32 - [Kiedy model potrzebuje więcej instrukcji] Modele frontierowe i powtarzalność procesu.",
+      "40:06 - [Okładki: referencje czy ściana tekstu?] Doświadczenia z Qwen-Image, Gemini i GPT Image.",
+      "43:42 - [Od porzuconych prób do działających klipów] Dlaczego warto wrócić do zadania, które wcześniej nie działało.",
+      "48:08 - [Spróbuj jednego zadania poza kodem] Co z automatyzacji montażu można przenieść do własnej pracy."
+    ],
+    "tags": [
+      "betterdevclub",
+      "ai",
+      "freehand",
+      "agent-harness",
+      "hermes-agent",
+      "montaż-wideo",
+      "skille",
+      "ffmpeg"
+    ],
+    "platforms": {
+      "youtube": "",
+      "spotify": "",
+      "apple": ""
+    },
+    "resources": [
+      {
+        "type": "link",
+        "url": "https://github.com/microsoft/FreeHand",
+        "label": "Freehand — repozytorium",
+        "description": "Model wykonawczy, dokumentacja i ograniczenia bezpieczeństwa."
+      },
+      {
+        "type": "link",
+        "url": "https://arxiv.org/abs/2612.02442",
+        "label": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+        "description": "Preprint i wyniki raportowane przez autorów projektu."
+      },
+      {
+        "type": "link",
+        "url": "https://hermes-agent.nousresearch.com/docs",
+        "label": "Hermes Agent",
+        "description": "Dokumentacja agenta używanego w workflow BDC."
+      },
+      {
+        "type": "link",
+        "url": "https://www.ffmpeg.org/",
+        "label": "FFmpeg",
+        "description": "Narzędzie wykorzystywane do składania klatek i wideo."
+      },
+      {
+        "type": "link",
+        "url": "https://github.com/QwenLM/Qwen-Image",
+        "label": "Qwen-Image",
+        "description": "Projekt modelu generowania obrazów, o którym rozmawiają prowadzący."
+      }
+    ],
+    "youtubeId": ""
+  },
+  {
     "id": 49,
     "num": "49",
     "title": "Jak rozpoznać dobrego programistę, gdy każdy ma AI? | Better Dev Club #49",
