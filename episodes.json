@@ -2,7 +2,6 @@
   {
     "id": 49,
     "num": "49",
-    "notPublished": true,
     "title": "Jak rozpoznać dobrego programistę, gdy każdy ma AI? | Better Dev Club #49",
     "date": "2026-12-03",
     "duration": "41:59",
@@ -31,9 +30,9 @@
       "culture-fit"
     ],
     "platforms": {
-      "youtube": "",
-      "spotify": "",
-      "apple": ""
+      "youtube": "https://youtu.be/VMLhXpG4yN4",
+      "spotify": "https://open.spotify.com/episode/7vZVgxT73XEWgRS0k5CaiP?si=l4aRaI28SHKi_UXavRXSJg",
+      "apple": "https://podcasts.apple.com/us/podcast/better-dev-club-49-jak-rozpozna%C4%87-dobrego-programist%C4%99/id1848840540?i=1000805413799"
     },
     "resources": [
       {
@@ -67,7 +66,7 @@
         "description": "Rekord bibliograficzny Open Library dla książki polecanej w rozmowie."
       }
     ],
-    "youtubeId": ""
+    "youtubeId": "VMLhXpG4yN4"
   },
   {
     "id": 48,
