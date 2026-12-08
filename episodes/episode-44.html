@@ -986,7 +986,7 @@ Nie mamy gotowej recepty na wypalenie. Dzielimy się własnymi doświadczeniami:
             const [loading, setLoading] = useState(true);
 
             useEffect(() => {
-                const version = "33be3edfbc";
+                const version = "588d4d5c34";
                 Promise.all([
                     fetch(`/episodes.json?v=${version}`).then(res => res.json()),
                     fetch(`/speakers.json?v=${version}`).then(res => res.json())
