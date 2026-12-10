@@ -1,0 +1,8 @@
+# cloud session: pip install -r requirements.txt --break-system-packages
+faster-whisper
+numpy
+scipy
+scikit-learn
+pillow
+opencv-python-headless
+brotli          # JetBrains Mono .woff2 in PIL needs FreeType with brotli; fontTools check uses it too
